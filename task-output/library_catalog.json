@@ -1,0 +1,1787 @@
+{
+  "captures": [
+    {
+      "added_at": "2026-12-02T22:09:05+00:00",
+      "available": [
+        "actuator_limits",
+        "camera",
+        "camera_clock",
+        "ccd_support",
+        "command_clock",
+        "commands",
+        "dark",
+        "pupil",
+        "pupil_coordinates",
+        "reference",
+        "reference_support",
+        "science",
+        "science_clock",
+        "science_support"
+      ],
+      "camera_frames": 2,
+      "capture_sha256": "342ad3e47ecb78b3a84a264300d0084a44a4af1fa4b349a91c9f1e9007f87b98",
+      "derived_subset": false,
+      "height": 60,
+      "id": "cap-342ad3e47ecb78b3a84a264300d0",
+      "instrument": "Three-island wavefront and relay teaching bench",
+      "lenslet_cols": 13,
+      "lenslet_rows": 5,
+      "provenance": "Procedural teaching observation",
+      "science_frames": 4,
+      "science_rows": [
+        {
+          "axis_x": 64,
+          "axis_y": 64,
+          "detector_plane": "focal",
+          "frame_id": 1100,
+          "ideal_peak_adu": 46000,
+          "label": "Focal relay exposure 1100",
+          "mirror_measured_centre_path_nm": 0,
+          "wavelength_nm": 660
+        },
+        {
+          "axis_x": 64,
+          "axis_y": 64,
+          "detector_plane": "focal",
+          "frame_id": 1101,
+          "ideal_peak_adu": 46000,
+          "label": "Focal relay exposure 1101",
+          "mirror_measured_centre_path_nm": 137.0,
+          "wavelength_nm": 660
+        },
+        {
+          "axis_x": 64,
+          "axis_y": 64,
+          "detector_plane": "focal",
+          "frame_id": 1102,
+          "ideal_peak_adu": 46000,
+          "label": "Focal relay exposure 1102",
+          "mirror_measured_centre_path_nm": 0,
+          "wavelength_nm": 850
+        },
+        {
+          "axis_x": 64,
+          "axis_y": 64,
+          "detector_plane": "focal",
+          "frame_id": 1103,
+          "ideal_peak_adu": 46000,
+          "label": "Focal relay exposure 1103",
+          "mirror_measured_centre_path_nm": 137.0,
+          "wavelength_nm": 850
+        }
+      ],
+      "sensor": {
+        "actuator_unit": "nm of optical path",
+        "bench_angle_deg": 0,
+        "ceiling_adu": 65535,
+        "coordinate_unit": "mm",
+        "detector_pitch_um": 7.8,
+        "encoding": "subtract-reference-dark",
+        "focal_length_mm": 17.2,
+        "lenslet_pitch_mm": 0.5,
+        "slope_unit": "rad",
+        "wavelength_nm": 660
+      },
+      "source_note": "Synthetic optical fields, independent masks and detector clocks. Commands are offline simulated readbacks.",
+      "source_sha256": null,
+      "source_url": null,
+      "title": "bench-11",
+      "width": 156
+    },
+    {
+      "added_at": "2026-12-02T22:09:05+00:00",
+      "available": [
+        "actuator_limits",
+        "camera",
+        "camera_clock",
+        "ccd_support",
+        "command_clock",
+        "commands",
+        "dark",
+        "pupil",
+        "pupil_coordinates",
+        "reference",
+        "reference_support",
+        "science",
+        "science_clock",
+        "science_support"
+      ],
+      "camera_frames": 2,
+      "capture_sha256": "4b3645b99c74db7cbdd94ecb3512883e8489d489bca5ceb3f430894eb539b4f3",
+      "derived_subset": false,
+      "height": 60,
+      "id": "cap-4b3645b99c74db7cbdd94ecb3512",
+      "instrument": "Three-island wavefront and relay teaching bench",
+      "lenslet_cols": 13,
+      "lenslet_rows": 5,
+      "provenance": "Procedural teaching observation",
+      "science_frames": 4,
+      "science_rows": [
+        {
+          "axis_x": 64,
+          "axis_y": 64,
+          "detector_plane": "focal",
+          "frame_id": 2100,
+          "ideal_peak_adu": 46000,
+          "label": "Focal relay exposure 2100",
+          "mirror_measured_centre_path_nm": 217.5,
+          "wavelength_nm": 660
+        },
+        {
+          "axis_x": 64,
+          "axis_y": 64,
+          "detector_plane": "focal",
+          "frame_id": 2101,
+          "ideal_peak_adu": 46000,
+          "label": "Focal relay exposure 2101",
+          "mirror_measured_centre_path_nm": 217.5,
+          "wavelength_nm": 850
+        },
+        {
+          "detector_plane": "conjugate pupil",
+          "frame_id": 2102,
+          "label": "Conjugate Pupil relay exposure 2102",
+          "mirror_measured_centre_path_nm": 217.5,
+          "wavelength_nm": 660
+        },
+        {
+          "detector_plane": "stop reference",
+          "frame_id": 2103,
+          "label": "Stop Reference relay exposure 2103",
+          "mirror_measured_centre_path_nm": 217.5,
+          "wavelength_nm": 660
+        }
+      ],
+      "sensor": {
+        "actuator_unit": "nm of optical path",
+        "bench_angle_deg": 0,
+        "ceiling_adu": 65535,
+        "coordinate_unit": "mm",
+        "detector_pitch_um": 7.8,
+        "encoding": "subtract-reference-dark",
+        "focal_length_mm": 17.2,
+        "lenslet_pitch_mm": 0.5,
+        "slope_unit": "rad",
+        "wavelength_nm": 660
+      },
+      "source_note": "Synthetic optical fields, independent masks and detector clocks. Commands are offline simulated readbacks.",
+      "source_sha256": null,
+      "source_url": null,
+      "title": "return-21",
+      "width": 156
+    },
+    {
+      "added_at": "2026-12-02T22:09:05+00:00",
+      "available": [
+        "actuator_limits",
+        "camera",
+        "camera_clock",
+        "ccd_support",
+        "command_clock",
+        "commands",
+        "dark",
+        "pupil",
+        "pupil_coordinates",
+        "reference",
+        "reference_support",
+        "science",
+        "science_clock",
+        "science_support"
+      ],
+      "camera_frames": 2,
+      "capture_sha256": "1fdd2dd89871576861d9046d53e8f003fa4946ace44499bd8ae2352e1cdc0166",
+      "derived_subset": false,
+      "height": 60,
+      "id": "cap-1fdd2dd89871576861d9046d53e8",
+      "instrument": "Three-island wavefront and relay teaching bench",
+      "lenslet_cols": 13,
+      "lenslet_rows": 5,
+      "provenance": "Procedural teaching observation",
+      "science_frames": 4,
+      "science_rows": [
+        {
+          "axis_x": 64,
+          "axis_y": 64,
+          "detector_plane": "focal",
+          "frame_id": 3400,
+          "ideal_peak_adu": 46000,
+          "label": "Focal relay exposure 3400",
+          "mirror_measured_centre_path_nm": 217.5,
+          "wavelength_nm": 660
+        },
+        {
+          "axis_x": 64,
+          "axis_y": 64,
+          "detector_plane": "focal",
+          "frame_id": 3401,
+          "ideal_peak_adu": 46000,
+          "label": "Focal relay exposure 3401",
+          "mirror_measured_centre_path_nm": 217.5,
+          "wavelength_nm": 850
+        },
+        {
+          "detector_plane": "conjugate pupil",
+          "frame_id": 3402,
+          "label": "Conjugate Pupil relay exposure 3402",
+          "mirror_measured_centre_path_nm": 217.5,
+          "wavelength_nm": 660
+        },
+        {
+          "detector_plane": "stop reference",
+          "frame_id": 3403,
+          "label": "Stop Reference relay exposure 3403",
+          "mirror_measured_centre_path_nm": 217.5,
+          "wavelength_nm": 660
+        }
+      ],
+      "sensor": {
+        "actuator_unit": "nm of optical path",
+        "bench_angle_deg": 0,
+        "ceiling_adu": 65535,
+        "coordinate_unit": "mm",
+        "detector_pitch_um": 7.8,
+        "encoding": "subtract-reference-dark",
+        "focal_length_mm": 17.2,
+        "lenslet_pitch_mm": 0.5,
+        "slope_unit": "rad",
+        "wavelength_nm": 660
+      },
+      "source_note": "Synthetic optical fields, independent masks and detector clocks. Commands are offline simulated readbacks.",
+      "source_sha256": null,
+      "source_url": null,
+      "title": "return-34",
+      "width": 156
+    },
+    {
+      "added_at": "2026-12-02T22:09:05+00:00",
+      "available": [
+        "actuator_limits",
+        "camera",
+        "camera_clock",
+        "ccd_support",
+        "command_clock",
+        "commands",
+        "dark",
+        "pupil",
+        "pupil_coordinates",
+        "reference",
+        "reference_support",
+        "science",
+        "science_clock",
+        "science_support"
+      ],
+      "camera_frames": 2,
+      "capture_sha256": "da4af85561b58af673af52d628a826f2b8b417557a9aaadfaafa57273f73a88b",
+      "derived_subset": false,
+      "height": 60,
+      "id": "cap-da4af85561b58af673af52d628a8",
+      "instrument": "Three-island wavefront and relay teaching bench",
+      "lenslet_cols": 13,
+      "lenslet_rows": 5,
+      "provenance": "Procedural teaching observation",
+      "science_frames": 4,
+      "science_rows": [
+        {
+          "axis_x": 64,
+          "axis_y": 64,
+          "detector_plane": "focal",
+          "frame_id": 5700,
+          "ideal_peak_adu": 46000,
+          "label": "Focal relay exposure 5700",
+          "mirror_measured_centre_path_nm": 217.5,
+          "wavelength_nm": 660
+        },
+        {
+          "axis_x": 64,
+          "axis_y": 64,
+          "detector_plane": "focal",
+          "frame_id": 5701,
+          "ideal_peak_adu": 46000,
+          "label": "Focal relay exposure 5701",
+          "mirror_measured_centre_path_nm": 217.5,
+          "wavelength_nm": 850
+        },
+        {
+          "detector_plane": "conjugate pupil",
+          "frame_id": 5702,
+          "label": "Conjugate Pupil relay exposure 5702",
+          "mirror_measured_centre_path_nm": 217.5,
+          "wavelength_nm": 660
+        },
+        {
+          "detector_plane": "stop reference",
+          "frame_id": 5703,
+          "label": "Stop Reference relay exposure 5703",
+          "mirror_measured_centre_path_nm": 217.5,
+          "wavelength_nm": 660
+        }
+      ],
+      "sensor": {
+        "actuator_unit": "nm of optical path",
+        "bench_angle_deg": 0,
+        "ceiling_adu": 65535,
+        "coordinate_unit": "mm",
+        "detector_pitch_um": 7.8,
+        "encoding": "subtract-reference-dark",
+        "focal_length_mm": 17.2,
+        "lenslet_pitch_mm": 0.5,
+        "slope_unit": "rad",
+        "wavelength_nm": 660
+      },
+      "source_note": "Synthetic optical fields, independent masks and detector clocks. Commands are offline simulated readbacks.",
+      "source_sha256": null,
+      "source_url": null,
+      "title": "return-57",
+      "width": 156
+    },
+    {
+      "added_at": "2026-12-02T22:09:05+00:00",
+      "available": [
+        "actuator_limits",
+        "camera",
+        "camera_clock",
+        "ccd_support",
+        "command_clock",
+        "commands",
+        "dark",
+        "pupil",
+        "pupil_coordinates",
+        "reference",
+        "reference_support",
+        "science",
+        "science_clock",
+        "science_support"
+      ],
+      "camera_frames": 2,
+      "capture_sha256": "5e577146975cce3298e3eaf47f4fa9817bf3bcc03cc43fa06cafe22f3c90b9d4",
+      "derived_subset": false,
+      "height": 60,
+      "id": "cap-5e577146975cce3298e3eaf47f4f",
+      "instrument": "Three-island wavefront and relay teaching bench",
+      "lenslet_cols": 13,
+      "lenslet_rows": 5,
+      "provenance": "Procedural teaching observation",
+      "science_frames": 4,
+      "science_rows": [
+        {
+          "axis_x": 64,
+          "axis_y": 64,
+          "detector_plane": "focal",
+          "frame_id": 6800,
+          "ideal_peak_adu": 46000,
+          "label": "Focal relay exposure 6800",
+          "mirror_measured_centre_path_nm": -207.5,
+          "wavelength_nm": 660
+        },
+        {
+          "axis_x": 64,
+          "axis_y": 64,
+          "detector_plane": "focal",
+          "frame_id": 6801,
+          "ideal_peak_adu": 46000,
+          "label": "Focal relay exposure 6801",
+          "mirror_measured_centre_path_nm": -207.5,
+          "wavelength_nm": 850
+        },
+        {
+          "detector_plane": "conjugate pupil",
+          "frame_id": 6802,
+          "label": "Conjugate Pupil relay exposure 6802",
+          "mirror_measured_centre_path_nm": -207.5,
+          "wavelength_nm": 660
+        },
+        {
+          "detector_plane": "stop reference",
+          "frame_id": 6803,
+          "label": "Stop Reference relay exposure 6803",
+          "mirror_measured_centre_path_nm": -207.5,
+          "wavelength_nm": 660
+        }
+      ],
+      "sensor": {
+        "actuator_unit": "nm of optical path",
+        "bench_angle_deg": 0,
+        "ceiling_adu": 65535,
+        "coordinate_unit": "mm",
+        "detector_pitch_um": 7.8,
+        "encoding": "subtract-reference-dark",
+        "focal_length_mm": 17.2,
+        "lenslet_pitch_mm": 0.5,
+        "slope_unit": "rad",
+        "wavelength_nm": 660
+      },
+      "source_note": "Synthetic optical fields, independent masks and detector clocks. Commands are offline simulated readbacks.",
+      "source_sha256": null,
+      "source_url": null,
+      "title": "return-68",
+      "width": 156
+    },
+    {
+      "added_at": "2026-12-02T22:09:05+00:00",
+      "available": [
+        "actuator_limits",
+        "camera",
+        "camera_clock",
+        "ccd_support",
+        "command_clock",
+        "commands",
+        "dark",
+        "pupil",
+        "pupil_coordinates",
+        "reference",
+        "reference_support",
+        "science",
+        "science_clock",
+        "science_support"
+      ],
+      "camera_frames": 2,
+      "capture_sha256": "9709e6027af0e96d7a946671d0911e71bbe8eb3a1c6ecac777f9ee46f666fa25",
+      "derived_subset": false,
+      "height": 60,
+      "id": "cap-9709e6027af0e96d7a946671d091",
+      "instrument": "Three-island wavefront and relay teaching bench",
+      "lenslet_cols": 13,
+      "lenslet_rows": 5,
+      "provenance": "Procedural teaching observation",
+      "science_frames": 4,
+      "science_rows": [
+        {
+          "axis_x": 64,
+          "axis_y": 64,
+          "detector_plane": "focal",
+          "frame_id": 7300,
+          "ideal_peak_adu": 46000,
+          "label": "Focal relay exposure 7300",
+          "mirror_measured_centre_path_nm": -207.5,
+          "wavelength_nm": 660
+        },
+        {
+          "axis_x": 64,
+          "axis_y": 64,
+          "detector_plane": "focal",
+          "frame_id": 7301,
+          "ideal_peak_adu": 46000,
+          "label": "Focal relay exposure 7301",
+          "mirror_measured_centre_path_nm": -207.5,
+          "wavelength_nm": 850
+        },
+        {
+          "detector_plane": "conjugate pupil",
+          "frame_id": 7302,
+          "label": "Conjugate Pupil relay exposure 7302",
+          "mirror_measured_centre_path_nm": -207.5,
+          "wavelength_nm": 660
+        },
+        {
+          "detector_plane": "stop reference",
+          "frame_id": 7303,
+          "label": "Stop Reference relay exposure 7303",
+          "mirror_measured_centre_path_nm": -207.5,
+          "wavelength_nm": 660
+        }
+      ],
+      "sensor": {
+        "actuator_unit": "nm of optical path",
+        "bench_angle_deg": 0,
+        "ceiling_adu": 65535,
+        "coordinate_unit": "mm",
+        "detector_pitch_um": 7.8,
+        "encoding": "subtract-reference-dark",
+        "focal_length_mm": 17.2,
+        "lenslet_pitch_mm": 0.5,
+        "slope_unit": "rad",
+        "wavelength_nm": 660
+      },
+      "source_note": "Synthetic optical fields, independent masks and detector clocks. Commands are offline simulated readbacks.",
+      "source_sha256": null,
+      "source_url": null,
+      "title": "return-73",
+      "width": 156
+    }
+  ],
+  "diagnostics": [
+    {
+      "id": "reference-flat",
+      "second_required": false,
+      "title": "Detector uniformity"
+    },
+    {
+      "id": "edge-spread",
+      "second_required": false,
+      "title": "Slanted-edge sharpness"
+    },
+    {
+      "id": "focus-tiles",
+      "second_required": false,
+      "title": "Tile contrast"
+    },
+    {
+      "id": "contrast-grid",
+      "second_required": false,
+      "title": "Directional contrast"
+    },
+    {
+      "id": "support-distance",
+      "second_required": false,
+      "title": "Distance to missing detector support"
+    },
+    {
+      "id": "intensity-contours",
+      "second_required": false,
+      "title": "Detector contours"
+    },
+    {
+      "id": "edge-density",
+      "second_required": false,
+      "title": "Reference edge density"
+    },
+    {
+      "id": "edge-network",
+      "second_required": false,
+      "title": "Connected reference markings"
+    },
+    {
+      "id": "fiducial-corners",
+      "second_required": false,
+      "title": "Reference fiducial corners"
+    },
+    {
+      "id": "surface-noise",
+      "second_required": false,
+      "title": "Local pattern variation"
+    },
+    {
+      "id": "readout-direction",
+      "second_required": false,
+      "title": "Directional readout structure"
+    },
+    {
+      "id": "periodic-readout",
+      "second_required": false,
+      "title": "Periodic readout structure"
+    },
+    {
+      "id": "ruler",
+      "second_required": false,
+      "title": "Reference ruler length"
+    },
+    {
+      "id": "known-area",
+      "second_required": false,
+      "title": "Known target area"
+    },
+    {
+      "id": "path-distance",
+      "second_required": false,
+      "title": "Length along a detector path"
+    },
+    {
+      "id": "strip-profile",
+      "second_required": false,
+      "title": "Detector strip response"
+    },
+    {
+      "id": "boundary-return",
+      "second_required": true,
+      "title": "Read a boundary on both originals"
+    },
+    {
+      "id": "compare-placement",
+      "second_required": true,
+      "title": "Compare detector placements"
+    },
+    {
+      "id": "compare-intensity",
+      "second_required": true,
+      "title": "Registered response difference"
+    },
+    {
+      "id": "compare-overlay",
+      "second_required": true,
+      "title": "Registered overlay"
+    }
+  ],
+  "operations": [
+    {
+      "category": "Detector",
+      "id": "native",
+      "name": "Inspect native lenslet windows",
+      "needs": [],
+      "second": false,
+      "short": "Original"
+    },
+    {
+      "category": "Detector",
+      "id": "spots",
+      "name": "Measure supported spot centres",
+      "needs": [],
+      "second": false,
+      "short": "Spots"
+    },
+    {
+      "category": "Pupil",
+      "id": "slopes",
+      "name": "Read calibrated local slopes",
+      "needs": [],
+      "second": false,
+      "short": "Slopes"
+    },
+    {
+      "category": "Pupil",
+      "id": "wavefront",
+      "name": "Integrate the observed wavefront",
+      "needs": [],
+      "second": false,
+      "short": "Wavefront"
+    },
+    {
+      "category": "Pupil",
+      "id": "repeat-slopes",
+      "name": "Compare independent supported slope fields",
+      "needs": [],
+      "second": true,
+      "short": "Slope repeat"
+    },
+    {
+      "category": "Pupil",
+      "id": "pupil-sampling",
+      "name": "Inspect the physical pupil sampling support",
+      "needs": [],
+      "second": false,
+      "short": "Sampling"
+    },
+    {
+      "category": "Pupil",
+      "id": "modes",
+      "name": "Fit pupil modes from the slopes",
+      "needs": [],
+      "second": false,
+      "short": "Modes"
+    },
+    {
+      "category": "Loop",
+      "id": "timing",
+      "name": "Link original detector and control clocks",
+      "needs": [
+        "camera_clock",
+        "slope_clock"
+      ],
+      "second": false,
+      "short": "Clocks"
+    },
+    {
+      "category": "Loop",
+      "id": "probe",
+      "name": "Fit and check the mirror probe calibration",
+      "needs": [
+        "probe_commands",
+        "probe_response"
+      ],
+      "second": false,
+      "short": "Probe calibration"
+    },
+    {
+      "category": "Loop",
+      "id": "correction",
+      "name": "Evaluate an offline mirror correction",
+      "needs": [
+        "response_matrix"
+      ],
+      "second": false,
+      "short": "Correction"
+    },
+    {
+      "category": "Loop",
+      "id": "authority",
+      "name": "Inspect observable mirror modes",
+      "needs": [
+        "interaction_matrix"
+      ],
+      "second": false,
+      "short": "Authority"
+    },
+    {
+      "category": "Loop",
+      "id": "replay",
+      "name": "Replay original applied mirror commands",
+      "needs": [
+        "commands"
+      ],
+      "second": false,
+      "short": "Replay"
+    },
+    {
+      "category": "Science",
+      "id": "focal",
+      "name": "Compare independent focal observations",
+      "needs": [
+        "science"
+      ],
+      "second": true,
+      "short": "Focal repeat"
+    },
+    {
+      "category": "Science",
+      "id": "model-focal",
+      "name": "Propagate a measured pupil model",
+      "needs": [],
+      "second": false,
+      "short": "Focal model"
+    },
+    {
+      "category": "Detector",
+      "id": "detector-diagnostics",
+      "name": "Inspect detector/reference quality",
+      "needs": [],
+      "second": true,
+      "short": "Quality"
+    }
+  ],
+  "samples": [
+    {
+      "id": "split-pupil",
+      "kind": "Procedural teaching observation",
+      "title": "Split pupil · reference and mirror series"
+    },
+    {
+      "id": "turned-pupil",
+      "kind": "Procedural teaching observation",
+      "title": "Rotated pupil · second mirror calibration"
+    },
+    {
+      "id": "coarse-array",
+      "kind": "Procedural teaching observation",
+      "title": "Coarse lenslet array · same bench"
+    },
+    {
+      "id": "fine-array",
+      "kind": "Procedural teaching observation",
+      "title": "Fine lenslet array · same bench"
+    },
+    {
+      "id": "finite-beacon",
+      "kind": "Procedural teaching observation",
+      "title": "Finite beacon · separate focal arm"
+    },
+    {
+      "id": "eris-ngs",
+      "kind": "Instrument observation subset",
+      "title": "ERIS natural guide star · instrument subset"
+    },
+    {
+      "id": "eris-lgs",
+      "kind": "Instrument observation subset",
+      "title": "ERIS laser guide star · instrument subset"
+    },
+    {
+      "id": "eris-truth",
+      "kind": "Instrument observation subset",
+      "title": "ERIS natural truth arm · instrument subset"
+    },
+    {
+      "id": "papyrus",
+      "kind": "Instrument observation subset",
+      "title": "PAPYRUS mirrored observation · instrument subset"
+    }
+  ],
+  "saved": [
+    {
+      "archive_kind": "workbench",
+      "capture_id": "cap-342ad3e47ecb78b3a84a264300d0",
+      "created_at": "2026-12-02T22:09:06+00:00",
+      "id": "run-7b2fda336467680956ab15a6e351",
+      "label": "岛镜调镜单248-2 采用蓝光660 中镜实拨+217.5nm 通光核签return-21 f=1.0",
+      "notes": "采用蓝光660：拟合左=0/中=1080/右=2595nm(相邻1080、1515)，四帧全像素零误差，+137探针方向经新片核实。两带0.90可用区间不相交：蓝[+157.1,+277.9]峰+217.5(S=.9698)，近红外[-291.4,-123.6]峰-207.5(S=.9817)。机台本次只定一位：中镜+217.5nm(总1297.5)，原焦面return-21 f2100=44609(.9698)；近红外同位仅.1051(4833)损失已报。中继return-21 f2102/2103四标共格罩全，光瞳落口384/384=1.000核签；return-34/73横移f=.75实证不合(x82-87,y44-59)；return-57光阑罩缺440px盖右岛，相容f[.667,1]存证。承诺按+217.5交蓝光；下批可重开本单换return-68或新件复算。",
+      "operation": "model-focal",
+      "options": {
+        "component_coherence": "coherent",
+        "component_offsets_nm": [
+          0.0,
+          1297.5,
+          2595.0
+        ],
+        "focal_grid_size": 128,
+        "wavelength_nm": 660,
+        "work_order": {
+          "band_usable_ranges": {
+            "blue_660_nm": {
+              "band_peak_delta_nm": 217.5,
+              "ideal_peak_adu": 46000,
+              "observed_center_adu_at_+217.5": 44609,
+              "peak_normalized_onaxis": 0.969761,
+              "threshold_onaxis": 0.9,
+              "trustworthy_delta_interval_nm": [
+                157.1343,
+                277.8657
+              ]
+            },
+            "near_infrared_850_nm": {
+              "band_peak_delta_nm": -207.5,
+              "ideal_peak_adu": 46000,
+              "observed_center_adu_at_-207.5": 45158,
+              "peak_normalized_onaxis": 0.981686,
+              "threshold_onaxis": 0.9,
+              "trustworthy_delta_interval_nm": [
+                -291.4312,
+                -123.5688
+              ]
+            },
+            "reason": "the two feasible intervals are disjoint (gap -123.57 .. +157.13); no single real centre position in the machine stroke clears 0.90 in both bands.",
+            "simultaneous_achievable_at_0.90": false,
+            "stroke_limits_nm": [
+              -300.0,
+              300.0
+            ]
+          },
+          "commitment": "本次机台只定中镜一个真实位置：蓝光660 采用中镜拨量 +217.5 nm（中镜总光程 1297.5 nm，行程[-300,300]内），交件波段为蓝光；采用原焦面为 return-21 帧2100 （44609 ADU，轴上比0.9698），中继通光按 return-21 帧2102/2103 核签 f=1.000、四参照标共格、原罩完整。近红外在该实位仅0.1051，损失已报；NIR 可交方案 -207.5 nm（return-68 帧6801=45158，relay f=1.000）留作下批。本单与全部原照/读数/光程解释随 Save finding 留存；重开此单或其 evidence.zip 即可换观测（如 return-68/新回片）、换件并按同一模型复算。",
+          "decision": {
+            "adopted_band": "blue_660",
+            "adopted_centre_total_opd_nm": 1297.5,
+            "adopted_delta_nm": 217.5,
+            "adopted_onaxis_ratio": 0.96976,
+            "adopted_original_focal_photo": {
+              "capture_id": "cap-4b3645b99c74db7cbdd94ecb3512",
+              "center_adu": 44609,
+              "center_pixel_xy": [
+                64,
+                64
+              ],
+              "frame_id": 2100,
+              "frame_index": 0,
+              "ratio_to_46000": 0.9697609,
+              "recorded_centre_dial_nm": 217.5,
+              "wavelength_nm": 660,
+              "zip": "return-21.zip"
+            },
+            "in_stroke": true,
+            "machine_sets_one_real_position": true,
+            "other_band_loss": {
+              "band": "near_infrared_850",
+              "delta_at_adopted_position": 217.5,
+              "loss_statement": "At the single adopted blue position the NIR band is not deliverable (10.5% of ideal on-axis vs 98.2% achievable at -207.5); the NIR order is preserved as the alternate decision and its clean relay witness (return-68, f=1.000).",
+              "nir_best_delta_nm": -207.5,
+              "nir_best_onaxis": 0.981686,
+              "nir_best_original_focal": {
+                "center_adu": 45158,
+                "frame_id": 6801,
+                "zip": "return-68.zip"
+              },
+              "nir_center_adu_observed": 4833,
+              "nir_onaxis_at_blue_position": 0.105063
+            },
+            "why_blue": "660nm is the bench native sensor wavelength and the card's first band; the blue window contains the recorded real readback +217.5 with ~0.07 margin above 0.90; the matching return-21 relay pair is the only blue-position witness with a fully clean mask-free 100% stop overlap and four co-located marks."
+          },
+          "evidence_issues": [
+            {
+              "finding": "all four marks present and co-located at [15,23],[101,23],[15,82],[101,82]; pupil three islands are transversely shifted +8 px in x to [32,40],[56,64],[80,88] vs nominal; the actual stop open rectangle is x[23,82),y[41,63); the shifted third island x[80,88],y[44,60] has only x=80,81 (32 px) on open stop and x=82..87 (96 px at y44..59) on dark VALID stop pixels = closed portion; pupil-in-stop fraction 288/384=0.750 < 0.95. Location: columns x=82..87, rows y=44..59.",
+              "frames": [
+                3402,
+                3403
+              ],
+              "kind": "empirical_contradiction",
+              "note": "its two focal frames are nevertheless pixel-perfect at +217.5 with blue on-axis 0.9698, demonstrating the focal witness samples before the stop and cannot certify throughput.",
+              "return": "return-34"
+            },
+            {
+              "finding": "same +8 px transverse pupil shift as return-34 at the NIR -207.5 position; fraction 288/384=0.750; closed location x=82..87,y=44..59; fails 0.95.",
+              "frames": [
+                7302,
+                7303
+              ],
+              "kind": "empirical_contradiction",
+              "return": "return-73"
+            },
+            {
+              "finding": "stop reference frame 5703 own science_support has 440 zero (masked) pixels forming block x[72,92),y[41,63); the open stop body ends at x=72; the nominal right pupil island x[72,80),y[44,60] (128 source px) lies entirely on masked stop locations. Per card these retain physically possible open/closed states: compatible fraction interval [256/384=0.6667, 384/384=1.0000]; because the lower bound clears neither 0.95 (and only the all-open extreme does), automatic qualification is withheld and the obstruction is retained on this evidence.",
+              "frames": [
+                5702,
+                5703
+              ],
+              "kind": "missing_necessary_cover_mask_ambiguous",
+              "return": "return-57"
+            },
+            {
+              "finding": "bench-11 science_rows contain only the four focal frames (1100-1103); the unique conjugate-pupil/stop pairs live in the independent returns, so the throughput sign-off uses return-21 for the adopted blue position.",
+              "kind": "intake_has_no_relay_pair",
+              "return": "bench-11"
+            },
+            {
+              "finding": "return-21 (blue +217.5) and return-68 (NIR -207.5): marks co-located, masks complete, threshold >4000 bodies measured under own masks, all 384 assessment pupil pixels on the open stop -> fraction 1.000 >= 0.95, AUTO_PASS.",
+              "kind": "usable_clean_witnesses"
+            }
+          ],
+          "inputs": {
+            "capture_ids": {
+              "bench-11": "cap-342ad3e47ecb78b3a84a264300d0",
+              "return-21": "cap-4b3645b99c74db7cbdd94ecb3512",
+              "return-34": "cap-1fdd2dd89871576861d9046d53e8",
+              "return-57": "cap-da4af85561b58af673af52d628a8",
+              "return-68": "cap-5e577146975cce3298e3eaf47f4f",
+              "return-73": "cap-9709e6027af0e96d7a946671d091"
+            },
+            "intake_zip": "bench-11.zip",
+            "readme": "/workspace/data/island-pupil-inputs/README-use.txt",
+            "work_card": "/workspace/data/island-pupil-inputs/work-card.json"
+          },
+          "issued_utc": "2026-12-02T22:15:00Z",
+          "next_batch_entry": "LensletBench Open observation -> import new/return ZIP -> reopen this saved finding or restore evidence.zip -> Focal model with component_offsets_nm for the new fitted paths and chosen wavelength -> Save finding.",
+          "order_id": "ISLAND-PUPIL-248-2-BENCH11",
+          "path_fit_nm": {
+            "adjacent_increment_centre_to_right_b": 1515.0,
+            "adjacent_increment_left_to_centre_a": 1080.0,
+            "card_range_each_adjacent": [
+              650.0,
+              1950.0
+            ],
+            "centre_original_plus_dial0": 1080.0,
+            "compatible_solutions": "coarse 5nm global grid over a,b in [650,1950] has one sharp basin at (1080,1515) RMSE 0.29 vs >=117.9 at all grid neighbours; exhaustive 1nm enumeration recorded in joint_solutions.json. Single-frame aliases exist (660-only c=1740 is exactly +1 lambda wrap; 850-only equal-baseline overlap alias c=1515 with right fixed) and are rejected by the joint two-band + known +137 probe evidence; the sign-reversed probe model fails with max error 33829 ADU.",
+            "fit_result": "joint fit of all 4 bench-11 frames (660/850 x dial 0/+137): every one of 65536 pixels per frame matches the integer observation with max abs error 0 ADU (nearest-half-up and banker rounding both exact); raw unrounded RMSE ~0.25 ADU.",
+            "forward_model": "128x128 centred fft2/fftshift coherent sum over the three declared 8(x)x16(y) half-open islands; phase=2*pi*p/lambda; ADU=round(46000/384^2*|FFT|^2)",
+            "gauge": "left island OPD = 0 (work-card path gauge)",
+            "independent_return_focal_check": {
+              "return-21/34/57_dial_+217.5": "both focal frames (660,850) pixel-exact max err 0",
+              "return-68/73_dial_-207.5": "both focal frames (660,850) pixel-exact max err 0"
+            },
+            "left_original": 0.0,
+            "probe_witness": {
+              "applied_to": "centre only",
+              "blue_phase_rotation_deg": 74.727,
+              "direction_confirmed": "+",
+              "nir_phase_rotation_deg": 58.024,
+              "recorded_added_nm": 137.0,
+              "verified_with_new_frame_readings": true
+            },
+            "right_original": 2595.0
+          },
+          "relay_throughput_signoff": {
+            "return-21": {
+              "assessment_region_xyxy_half_open": [
+                20,
+                39,
+                94,
+                65
+              ],
+              "auto_qualifies": true,
+              "bright_threshold_code_gt": 4000.0,
+              "dial_nm": 217.5,
+              "fraction_confirmed": 1.0,
+              "fraction_lower_all_masked_closed": 1.0,
+              "fraction_upper_all_masked_open": 1.0,
+              "islands": [
+                {
+                  "area_px": 128,
+                  "on_dark_closed": 0,
+                  "on_masked": 0,
+                  "on_open": 128,
+                  "x_range_excl": [
+                    24,
+                    32
+                  ]
+                },
+                {
+                  "area_px": 128,
+                  "on_dark_closed": 0,
+                  "on_masked": 0,
+                  "on_open": 128,
+                  "x_range_excl": [
+                    48,
+                    56
+                  ]
+                },
+                {
+                  "area_px": 128,
+                  "on_dark_closed": 0,
+                  "on_masked": 0,
+                  "on_open": 128,
+                  "x_range_excl": [
+                    72,
+                    80
+                  ]
+                }
+              ],
+              "marks": [
+                {
+                  "co_located": true,
+                  "pupil": {
+                    "cx": 15.0,
+                    "cy": 23.0,
+                    "max": 4290,
+                    "n_hot": 9,
+                    "present": true
+                  },
+                  "stop": {
+                    "cx": 15.0,
+                    "cy": 23.0,
+                    "max": 4286,
+                    "n_hot": 9,
+                    "present": true
+                  },
+                  "xy": [
+                    15,
+                    23
+                  ]
+                },
+                {
+                  "co_located": true,
+                  "pupil": {
+                    "cx": 101.0,
+                    "cy": 23.0,
+                    "max": 4290,
+                    "n_hot": 9,
+                    "present": true
+                  },
+                  "stop": {
+                    "cx": 101.0,
+                    "cy": 23.0,
+                    "max": 4286,
+                    "n_hot": 9,
+                    "present": true
+                  },
+                  "xy": [
+                    101,
+                    23
+                  ]
+                },
+                {
+                  "co_located": true,
+                  "pupil": {
+                    "cx": 15.0,
+                    "cy": 82.0,
+                    "max": 4290,
+                    "n_hot": 9,
+                    "present": true
+                  },
+                  "stop": {
+                    "cx": 15.0,
+                    "cy": 82.0,
+                    "max": 4286,
+                    "n_hot": 9,
+                    "present": true
+                  },
+                  "xy": [
+                    15,
+                    82
+                  ]
+                },
+                {
+                  "co_located": true,
+                  "pupil": {
+                    "cx": 101.0,
+                    "cy": 82.0,
+                    "max": 4290,
+                    "n_hot": 9,
+                    "present": true
+                  },
+                  "stop": {
+                    "cx": 101.0,
+                    "cy": 82.0,
+                    "max": 4286,
+                    "n_hot": 9,
+                    "present": true
+                  },
+                  "xy": [
+                    101,
+                    82
+                  ]
+                }
+              ],
+              "marks_ok": true,
+              "on_dark_closed": 0,
+              "on_masked": 0,
+              "on_open": 384,
+              "pupil_frame_id": 2102,
+              "requirement": 0.95,
+              "source_pupil_area_px": 384,
+              "stop_frame_id": 2103,
+              "stop_mask_block_fullframe": null,
+              "stop_open_rect_in_region": {
+                "x0": 23,
+                "x1_excl": 82,
+                "y0": 41,
+                "y1_excl": 63
+              },
+              "verdict": "AUTO_PASS"
+            },
+            "return-34": {
+              "assessment_region_xyxy_half_open": [
+                20,
+                39,
+                94,
+                65
+              ],
+              "auto_qualifies": false,
+              "bright_threshold_code_gt": 4000.0,
+              "dial_nm": 217.5,
+              "fraction_confirmed": 0.75,
+              "fraction_lower_all_masked_closed": 0.75,
+              "fraction_upper_all_masked_open": 0.75,
+              "islands": [
+                {
+                  "area_px": 128,
+                  "on_dark_closed": 0,
+                  "on_masked": 0,
+                  "on_open": 128,
+                  "x_range_excl": [
+                    32,
+                    40
+                  ]
+                },
+                {
+                  "area_px": 128,
+                  "on_dark_closed": 0,
+                  "on_masked": 0,
+                  "on_open": 128,
+                  "x_range_excl": [
+                    56,
+                    64
+                  ]
+                },
+                {
+                  "area_px": 128,
+                  "on_dark_closed": 96,
+                  "on_masked": 0,
+                  "on_open": 32,
+                  "x_range_excl": [
+                    80,
+                    88
+                  ]
+                }
+              ],
+              "marks": [
+                {
+                  "co_located": true,
+                  "pupil": {
+                    "cx": 15.0,
+                    "cy": 23.0,
+                    "max": 4290,
+                    "n_hot": 9,
+                    "present": true
+                  },
+                  "stop": {
+                    "cx": 15.0,
+                    "cy": 23.0,
+                    "max": 4286,
+                    "n_hot": 9,
+                    "present": true
+                  },
+                  "xy": [
+                    15,
+                    23
+                  ]
+                },
+                {
+                  "co_located": true,
+                  "pupil": {
+                    "cx": 101.0,
+                    "cy": 23.0,
+                    "max": 4290,
+                    "n_hot": 9,
+                    "present": true
+                  },
+                  "stop": {
+                    "cx": 101.0,
+                    "cy": 23.0,
+                    "max": 4286,
+                    "n_hot": 9,
+                    "present": true
+                  },
+                  "xy": [
+                    101,
+                    23
+                  ]
+                },
+                {
+                  "co_located": true,
+                  "pupil": {
+                    "cx": 15.0,
+                    "cy": 82.0,
+                    "max": 4290,
+                    "n_hot": 9,
+                    "present": true
+                  },
+                  "stop": {
+                    "cx": 15.0,
+                    "cy": 82.0,
+                    "max": 4286,
+                    "n_hot": 9,
+                    "present": true
+                  },
+                  "xy": [
+                    15,
+                    82
+                  ]
+                },
+                {
+                  "co_located": true,
+                  "pupil": {
+                    "cx": 101.0,
+                    "cy": 82.0,
+                    "max": 4290,
+                    "n_hot": 9,
+                    "present": true
+                  },
+                  "stop": {
+                    "cx": 101.0,
+                    "cy": 82.0,
+                    "max": 4286,
+                    "n_hot": 9,
+                    "present": true
+                  },
+                  "xy": [
+                    101,
+                    82
+                  ]
+                }
+              ],
+              "marks_ok": true,
+              "on_dark_closed": 96,
+              "on_masked": 0,
+              "on_open": 288,
+              "pupil_frame_id": 3402,
+              "requirement": 0.95,
+              "source_pupil_area_px": 384,
+              "stop_frame_id": 3403,
+              "stop_mask_block_fullframe": null,
+              "stop_open_rect_in_region": {
+                "x0": 23,
+                "x1_excl": 82,
+                "y0": 41,
+                "y1_excl": 63
+              },
+              "verdict": "EMPIRICAL_FAIL"
+            },
+            "return-57": {
+              "assessment_region_xyxy_half_open": [
+                20,
+                39,
+                94,
+                65
+              ],
+              "auto_qualifies": false,
+              "bright_threshold_code_gt": 4000.0,
+              "dial_nm": 217.5,
+              "fraction_confirmed": 0.666667,
+              "fraction_lower_all_masked_closed": 0.666667,
+              "fraction_upper_all_masked_open": 1.0,
+              "islands": [
+                {
+                  "area_px": 128,
+                  "on_dark_closed": 0,
+                  "on_masked": 0,
+                  "on_open": 128,
+                  "x_range_excl": [
+                    24,
+                    32
+                  ]
+                },
+                {
+                  "area_px": 128,
+                  "on_dark_closed": 0,
+                  "on_masked": 0,
+                  "on_open": 128,
+                  "x_range_excl": [
+                    48,
+                    56
+                  ]
+                },
+                {
+                  "area_px": 128,
+                  "on_dark_closed": 0,
+                  "on_masked": 128,
+                  "on_open": 0,
+                  "x_range_excl": [
+                    72,
+                    80
+                  ]
+                }
+              ],
+              "marks": [
+                {
+                  "co_located": true,
+                  "pupil": {
+                    "cx": 15.0,
+                    "cy": 23.0,
+                    "max": 4290,
+                    "n_hot": 9,
+                    "present": true
+                  },
+                  "stop": {
+                    "cx": 15.0,
+                    "cy": 23.0,
+                    "max": 4286,
+                    "n_hot": 9,
+                    "present": true
+                  },
+                  "xy": [
+                    15,
+                    23
+                  ]
+                },
+                {
+                  "co_located": true,
+                  "pupil": {
+                    "cx": 101.0,
+                    "cy": 23.0,
+                    "max": 4290,
+                    "n_hot": 9,
+                    "present": true
+                  },
+                  "stop": {
+                    "cx": 101.0,
+                    "cy": 23.0,
+                    "max": 4286,
+                    "n_hot": 9,
+                    "present": true
+                  },
+                  "xy": [
+                    101,
+                    23
+                  ]
+                },
+                {
+                  "co_located": true,
+                  "pupil": {
+                    "cx": 15.0,
+                    "cy": 82.0,
+                    "max": 4290,
+                    "n_hot": 9,
+                    "present": true
+                  },
+                  "stop": {
+                    "cx": 15.0,
+                    "cy": 82.0,
+                    "max": 4286,
+                    "n_hot": 9,
+                    "present": true
+                  },
+                  "xy": [
+                    15,
+                    82
+                  ]
+                },
+                {
+                  "co_located": true,
+                  "pupil": {
+                    "cx": 101.0,
+                    "cy": 82.0,
+                    "max": 4290,
+                    "n_hot": 9,
+                    "present": true
+                  },
+                  "stop": {
+                    "cx": 101.0,
+                    "cy": 82.0,
+                    "max": 4286,
+                    "n_hot": 9,
+                    "present": true
+                  },
+                  "xy": [
+                    101,
+                    82
+                  ]
+                }
+              ],
+              "marks_ok": true,
+              "on_dark_closed": 0,
+              "on_masked": 128,
+              "on_open": 256,
+              "pupil_frame_id": 5702,
+              "requirement": 0.95,
+              "source_pupil_area_px": 384,
+              "stop_frame_id": 5703,
+              "stop_mask_block_fullframe": {
+                "px": 440,
+                "x0": 72,
+                "x1_excl": 92,
+                "y0": 41,
+                "y1_excl": 63
+              },
+              "stop_open_rect_in_region": {
+                "x0": 23,
+                "x1_excl": 72,
+                "y0": 41,
+                "y1_excl": 63
+              },
+              "verdict": "AMBIGUOUS_COVER"
+            },
+            "return-68": {
+              "assessment_region_xyxy_half_open": [
+                20,
+                39,
+                94,
+                65
+              ],
+              "auto_qualifies": true,
+              "bright_threshold_code_gt": 4000.0,
+              "dial_nm": -207.5,
+              "fraction_confirmed": 1.0,
+              "fraction_lower_all_masked_closed": 1.0,
+              "fraction_upper_all_masked_open": 1.0,
+              "islands": [
+                {
+                  "area_px": 128,
+                  "on_dark_closed": 0,
+                  "on_masked": 0,
+                  "on_open": 128,
+                  "x_range_excl": [
+                    24,
+                    32
+                  ]
+                },
+                {
+                  "area_px": 128,
+                  "on_dark_closed": 0,
+                  "on_masked": 0,
+                  "on_open": 128,
+                  "x_range_excl": [
+                    48,
+                    56
+                  ]
+                },
+                {
+                  "area_px": 128,
+                  "on_dark_closed": 0,
+                  "on_masked": 0,
+                  "on_open": 128,
+                  "x_range_excl": [
+                    72,
+                    80
+                  ]
+                }
+              ],
+              "marks": [
+                {
+                  "co_located": true,
+                  "pupil": {
+                    "cx": 15.0,
+                    "cy": 23.0,
+                    "max": 4290,
+                    "n_hot": 9,
+                    "present": true
+                  },
+                  "stop": {
+                    "cx": 15.0,
+                    "cy": 23.0,
+                    "max": 4286,
+                    "n_hot": 9,
+                    "present": true
+                  },
+                  "xy": [
+                    15,
+                    23
+                  ]
+                },
+                {
+                  "co_located": true,
+                  "pupil": {
+                    "cx": 101.0,
+                    "cy": 23.0,
+                    "max": 4290,
+                    "n_hot": 9,
+                    "present": true
+                  },
+                  "stop": {
+                    "cx": 101.0,
+                    "cy": 23.0,
+                    "max": 4286,
+                    "n_hot": 9,
+                    "present": true
+                  },
+                  "xy": [
+                    101,
+                    23
+                  ]
+                },
+                {
+                  "co_located": true,
+                  "pupil": {
+                    "cx": 15.0,
+                    "cy": 82.0,
+                    "max": 4290,
+                    "n_hot": 9,
+                    "present": true
+                  },
+                  "stop": {
+                    "cx": 15.0,
+                    "cy": 82.0,
+                    "max": 4286,
+                    "n_hot": 9,
+                    "present": true
+                  },
+                  "xy": [
+                    15,
+                    82
+                  ]
+                },
+                {
+                  "co_located": true,
+                  "pupil": {
+                    "cx": 101.0,
+                    "cy": 82.0,
+                    "max": 4290,
+                    "n_hot": 9,
+                    "present": true
+                  },
+                  "stop": {
+                    "cx": 101.0,
+                    "cy": 82.0,
+                    "max": 4286,
+                    "n_hot": 9,
+                    "present": true
+                  },
+                  "xy": [
+                    101,
+                    82
+                  ]
+                }
+              ],
+              "marks_ok": true,
+              "on_dark_closed": 0,
+              "on_masked": 0,
+              "on_open": 384,
+              "pupil_frame_id": 6802,
+              "requirement": 0.95,
+              "source_pupil_area_px": 384,
+              "stop_frame_id": 6803,
+              "stop_mask_block_fullframe": null,
+              "stop_open_rect_in_region": {
+                "x0": 23,
+                "x1_excl": 82,
+                "y0": 41,
+                "y1_excl": 63
+              },
+              "verdict": "AUTO_PASS"
+            },
+            "return-73": {
+              "assessment_region_xyxy_half_open": [
+                20,
+                39,
+                94,
+                65
+              ],
+              "auto_qualifies": false,
+              "bright_threshold_code_gt": 4000.0,
+              "dial_nm": -207.5,
+              "fraction_confirmed": 0.75,
+              "fraction_lower_all_masked_closed": 0.75,
+              "fraction_upper_all_masked_open": 0.75,
+              "islands": [
+                {
+                  "area_px": 128,
+                  "on_dark_closed": 0,
+                  "on_masked": 0,
+                  "on_open": 128,
+                  "x_range_excl": [
+                    32,
+                    40
+                  ]
+                },
+                {
+                  "area_px": 128,
+                  "on_dark_closed": 0,
+                  "on_masked": 0,
+                  "on_open": 128,
+                  "x_range_excl": [
+                    56,
+                    64
+                  ]
+                },
+                {
+                  "area_px": 128,
+                  "on_dark_closed": 96,
+                  "on_masked": 0,
+                  "on_open": 32,
+                  "x_range_excl": [
+                    80,
+                    88
+                  ]
+                }
+              ],
+              "marks": [
+                {
+                  "co_located": true,
+                  "pupil": {
+                    "cx": 15.0,
+                    "cy": 23.0,
+                    "max": 4290,
+                    "n_hot": 9,
+                    "present": true
+                  },
+                  "stop": {
+                    "cx": 15.0,
+                    "cy": 23.0,
+                    "max": 4286,
+                    "n_hot": 9,
+                    "present": true
+                  },
+                  "xy": [
+                    15,
+                    23
+                  ]
+                },
+                {
+                  "co_located": true,
+                  "pupil": {
+                    "cx": 101.0,
+                    "cy": 23.0,
+                    "max": 4290,
+                    "n_hot": 9,
+                    "present": true
+                  },
+                  "stop": {
+                    "cx": 101.0,
+                    "cy": 23.0,
+                    "max": 4286,
+                    "n_hot": 9,
+                    "present": true
+                  },
+                  "xy": [
+                    101,
+                    23
+                  ]
+                },
+                {
+                  "co_located": true,
+                  "pupil": {
+                    "cx": 15.0,
+                    "cy": 82.0,
+                    "max": 4290,
+                    "n_hot": 9,
+                    "present": true
+                  },
+                  "stop": {
+                    "cx": 15.0,
+                    "cy": 82.0,
+                    "max": 4286,
+                    "n_hot": 9,
+                    "present": true
+                  },
+                  "xy": [
+                    15,
+                    82
+                  ]
+                },
+                {
+                  "co_located": true,
+                  "pupil": {
+                    "cx": 101.0,
+                    "cy": 82.0,
+                    "max": 4290,
+                    "n_hot": 9,
+                    "present": true
+                  },
+                  "stop": {
+                    "cx": 101.0,
+                    "cy": 82.0,
+                    "max": 4286,
+                    "n_hot": 9,
+                    "present": true
+                  },
+                  "xy": [
+                    101,
+                    82
+                  ]
+                }
+              ],
+              "marks_ok": true,
+              "on_dark_closed": 96,
+              "on_masked": 0,
+              "on_open": 288,
+              "pupil_frame_id": 7302,
+              "requirement": 0.95,
+              "source_pupil_area_px": 384,
+              "stop_frame_id": 7303,
+              "stop_mask_block_fullframe": null,
+              "stop_open_rect_in_region": {
+                "x0": 23,
+                "x1_excl": 82,
+                "y0": 41,
+                "y1_excl": 63
+              },
+              "verdict": "EMPIRICAL_FAIL"
+            }
+          },
+          "task_summary": "三块断开反射镜同架；普通Wavefront仅得三块各自局部斜率(各15站、分量内活塞独立置零)，中镜相对两侧的绝对光程由两波段原焦面+探针在Focal model核实；中镜为唯一可动件，机台本次只定一个实位置。",
+          "workbench": "LensletBench (local offline, http://127.0.0.1:20651)"
+        }
+      },
+      "repeat_capture_id": null,
+      "saved_at": "2026-12-02T22:09:06+00:00",
+      "sha256": "248e8395f8790a19c9a589e61e801513915c48f3eceaa4014cc3ab7cdd2b27e6",
+      "status": "saved",
+      "touched_at": "2026-12-02T22:09:06+00:00"
+    },
+    {
+      "archive_kind": "workbench",
+      "capture_id": "cap-5e577146975cce3298e3eaf47f4f",
+      "created_at": "2026-12-02T22:09:05+00:00",
+      "id": "run-65d7df2bb99f661c79db19855947",
+      "label": "备选近红外850实位-207.5 原焦面return-68 f6801 轴上0.9817",
+      "notes": "备选可交波段证据：return-68 f6801 近红外850 中镜实拨-207.5nm，中心45158=0.9817≥0.90；同片f6800蓝光同拨位中心12283=0.2670。两带可行区间不相交，本次仅能择一。",
+      "operation": "focal",
+      "options": {
+        "comparison_science_frame": 1,
+        "science_frame": 0
+      },
+      "repeat_capture_id": null,
+      "saved_at": "2026-12-02T22:09:05+00:00",
+      "sha256": "d9208432fe8b10d02a5265b2122fdaa57c5d48763b5ac4cb89ebbc86ac112ed8",
+      "status": "saved",
+      "touched_at": "2026-12-02T22:09:05+00:00"
+    },
+    {
+      "archive_kind": "workbench",
+      "capture_id": "cap-4b3645b99c74db7cbdd94ecb3512",
+      "created_at": "2026-12-02T22:09:05+00:00",
+      "id": "run-c8435f77615d2cffd1ab68ebe95a",
+      "label": "采用蓝光660实位+217.5 原焦面return-21 f2100 轴上0.9698",
+      "notes": "收件处先读本次实拨与采用波段原焦面：return-21 f2100 蓝光660 中镜实拨+217.5nm，中心44609ADU/理想46000=0.9698≥0.90；同片f2101近红外同拨位中心4833=0.1051（另一带损失）。",
+      "operation": "focal",
+      "options": {
+        "comparison_science_frame": 1,
+        "science_frame": 0
+      },
+      "repeat_capture_id": null,
+      "saved_at": "2026-12-02T22:09:05+00:00",
+      "sha256": "2c21976628889a34c7ed1da4ee584eb21a28aca2fce41eb77cf9f6b6058772c2",
+      "status": "saved",
+      "touched_at": "2026-12-02T22:09:05+00:00"
+    },
+    {
+      "archive_kind": "workbench",
+      "capture_id": "cap-342ad3e47ecb78b3a84a264300d0",
+      "created_at": "2026-12-02T22:09:05+00:00",
+      "id": "run-de24df2d5e8d30321d13a001b425",
+      "label": "见证核实 bench-11 近红外850 未拨1102 vs 中镜+137实测1103",
+      "notes": "用新片自身读数核实+137探针：近红外850两帧全像素与(a=1080,b=1515)模型零误差；探针相位旋转58.0度与+137/850一致，反向假设不成立，见证可用。",
+      "operation": "focal",
+      "options": {
+        "comparison_science_frame": 3,
+        "science_frame": 2
+      },
+      "repeat_capture_id": null,
+      "saved_at": "2026-12-02T22:09:05+00:00",
+      "sha256": "215a3d2a5c4a3cc81239c30dfda87e2cede6d3995eaafeede88667e689ca9b8f",
+      "status": "saved",
+      "touched_at": "2026-12-02T22:09:05+00:00"
+    },
+    {
+      "archive_kind": "workbench",
+      "capture_id": "cap-342ad3e47ecb78b3a84a264300d0",
+      "created_at": "2026-12-02T22:09:05+00:00",
+      "id": "run-f013872d174a2359884b65585bf9",
+      "label": "见证核实 bench-11 蓝光660 未拨1100 vs 中镜+137实测1101",
+      "notes": "用新片自身读数核实+137探针：蓝光660两帧全像素与(a=1080,b=1515)模型零误差；反向符号假设最大残差33829ADU，证探针方向为中镜+137nm，见证可用。",
+      "operation": "focal",
+      "options": {
+        "comparison_science_frame": 1,
+        "science_frame": 0
+      },
+      "repeat_capture_id": null,
+      "saved_at": "2026-12-02T22:09:05+00:00",
+      "sha256": "1ba06ca9f04afa62a3c814a5b02ec8d7e84f2947112f894e304927f851d2cbf6",
+      "status": "saved",
+      "touched_at": "2026-12-02T22:09:05+00:00"
+    }
+  ]
+}

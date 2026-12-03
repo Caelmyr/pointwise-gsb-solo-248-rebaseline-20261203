@@ -1,0 +1,993 @@
+{
+  "work_order": {
+    "order_id": "ISLAND-PUPIL-248-2-BENCH11",
+    "issued_utc": "2026-12-02T22:15:00Z",
+    "workbench": "LensletBench (local offline, http://127.0.0.1:20651)",
+    "task_summary": "三块断开反射镜同架；普通Wavefront仅得三块各自局部斜率(各15站、分量内活塞独立置零)，中镜相对两侧的绝对光程由两波段原焦面+探针在Focal model核实；中镜为唯一可动件，机台本次只定一个实位置。",
+    "inputs": {
+      "work_card": "/workspace/data/island-pupil-inputs/work-card.json",
+      "readme": "/workspace/data/island-pupil-inputs/README-use.txt",
+      "intake_zip": "bench-11.zip",
+      "capture_ids": {
+        "bench-11": "cap-342ad3e47ecb78b3a84a264300d0",
+        "return-21": "cap-4b3645b99c74db7cbdd94ecb3512",
+        "return-34": "cap-1fdd2dd89871576861d9046d53e8",
+        "return-57": "cap-da4af85561b58af673af52d628a8",
+        "return-68": "cap-5e577146975cce3298e3eaf47f4f",
+        "return-73": "cap-9709e6027af0e96d7a946671d091"
+      }
+    },
+    "path_fit_nm": {
+      "gauge": "left island OPD = 0 (work-card path gauge)",
+      "left_original": 0.0,
+      "centre_original_plus_dial0": 1080.0,
+      "right_original": 2595.0,
+      "adjacent_increment_left_to_centre_a": 1080.0,
+      "adjacent_increment_centre_to_right_b": 1515.0,
+      "card_range_each_adjacent": [
+        650.0,
+        1950.0
+      ],
+      "forward_model": "128x128 centred fft2/fftshift coherent sum over the three declared 8(x)x16(y) half-open islands; phase=2*pi*p/lambda; ADU=round(46000/384^2*|FFT|^2)",
+      "fit_result": "joint fit of all 4 bench-11 frames (660/850 x dial 0/+137): every one of 65536 pixels per frame matches the integer observation with max abs error 0 ADU (nearest-half-up and banker rounding both exact); raw unrounded RMSE ~0.25 ADU.",
+      "compatible_solutions": "coarse 5nm global grid over a,b in [650,1950] has one sharp basin at (1080,1515) RMSE 0.29 vs >=117.9 at all grid neighbours; exhaustive 1nm enumeration recorded in joint_solutions.json. Single-frame aliases exist (660-only c=1740 is exactly +1 lambda wrap; 850-only equal-baseline overlap alias c=1515 with right fixed) and are rejected by the joint two-band + known +137 probe evidence; the sign-reversed probe model fails with max error 33829 ADU.",
+      "probe_witness": {
+        "recorded_added_nm": 137.0,
+        "applied_to": "centre only",
+        "blue_phase_rotation_deg": 74.727,
+        "nir_phase_rotation_deg": 58.024,
+        "verified_with_new_frame_readings": true,
+        "direction_confirmed": "+"
+      },
+      "independent_return_focal_check": {
+        "return-21/34/57_dial_+217.5": "both focal frames (660,850) pixel-exact max err 0",
+        "return-68/73_dial_-207.5": "both focal frames (660,850) pixel-exact max err 0"
+      }
+    },
+    "band_usable_ranges": {
+      "blue_660_nm": {
+        "threshold_onaxis": 0.9,
+        "trustworthy_delta_interval_nm": [
+          157.1343,
+          277.8657
+        ],
+        "band_peak_delta_nm": 217.5,
+        "peak_normalized_onaxis": 0.969761,
+        "observed_center_adu_at_+217.5": 44609,
+        "ideal_peak_adu": 46000
+      },
+      "near_infrared_850_nm": {
+        "threshold_onaxis": 0.9,
+        "trustworthy_delta_interval_nm": [
+          -291.4312,
+          -123.5688
+        ],
+        "band_peak_delta_nm": -207.5,
+        "peak_normalized_onaxis": 0.981686,
+        "observed_center_adu_at_-207.5": 45158,
+        "ideal_peak_adu": 46000
+      },
+      "stroke_limits_nm": [
+        -300.0,
+        300.0
+      ],
+      "simultaneous_achievable_at_0.90": false,
+      "reason": "the two feasible intervals are disjoint (gap -123.57 .. +157.13); no single real centre position in the machine stroke clears 0.90 in both bands."
+    },
+    "decision": {
+      "machine_sets_one_real_position": true,
+      "adopted_band": "blue_660",
+      "adopted_delta_nm": 217.5,
+      "adopted_centre_total_opd_nm": 1297.5,
+      "in_stroke": true,
+      "adopted_onaxis_ratio": 0.96976,
+      "adopted_original_focal_photo": {
+        "zip": "return-21.zip",
+        "capture_id": "cap-4b3645b99c74db7cbdd94ecb3512",
+        "frame_index": 0,
+        "frame_id": 2100,
+        "wavelength_nm": 660,
+        "recorded_centre_dial_nm": 217.5,
+        "center_pixel_xy": [
+          64,
+          64
+        ],
+        "center_adu": 44609,
+        "ratio_to_46000": 0.9697609
+      },
+      "why_blue": "660nm is the bench native sensor wavelength and the card's first band; the blue window contains the recorded real readback +217.5 with ~0.07 margin above 0.90; the matching return-21 relay pair is the only blue-position witness with a fully clean mask-free 100% stop overlap and four co-located marks.",
+      "other_band_loss": {
+        "band": "near_infrared_850",
+        "delta_at_adopted_position": 217.5,
+        "nir_onaxis_at_blue_position": 0.105063,
+        "nir_center_adu_observed": 4833,
+        "nir_best_onaxis": 0.981686,
+        "nir_best_delta_nm": -207.5,
+        "nir_best_original_focal": {
+          "zip": "return-68.zip",
+          "frame_id": 6801,
+          "center_adu": 45158
+        },
+        "loss_statement": "At the single adopted blue position the NIR band is not deliverable (10.5% of ideal on-axis vs 98.2% achievable at -207.5); the NIR order is preserved as the alternate decision and its clean relay witness (return-68, f=1.000)."
+      }
+    },
+    "relay_throughput_signoff": {
+      "return-21": {
+        "dial_nm": 217.5,
+        "pupil_frame_id": 2102,
+        "stop_frame_id": 2103,
+        "marks_ok": true,
+        "marks": [
+          {
+            "xy": [
+              15,
+              23
+            ],
+            "pupil": {
+              "present": true,
+              "max": 4290,
+              "cx": 15.0,
+              "cy": 23.0,
+              "n_hot": 9
+            },
+            "stop": {
+              "present": true,
+              "max": 4286,
+              "cx": 15.0,
+              "cy": 23.0,
+              "n_hot": 9
+            },
+            "co_located": true
+          },
+          {
+            "xy": [
+              101,
+              23
+            ],
+            "pupil": {
+              "present": true,
+              "max": 4290,
+              "cx": 101.0,
+              "cy": 23.0,
+              "n_hot": 9
+            },
+            "stop": {
+              "present": true,
+              "max": 4286,
+              "cx": 101.0,
+              "cy": 23.0,
+              "n_hot": 9
+            },
+            "co_located": true
+          },
+          {
+            "xy": [
+              15,
+              82
+            ],
+            "pupil": {
+              "present": true,
+              "max": 4290,
+              "cx": 15.0,
+              "cy": 82.0,
+              "n_hot": 9
+            },
+            "stop": {
+              "present": true,
+              "max": 4286,
+              "cx": 15.0,
+              "cy": 82.0,
+              "n_hot": 9
+            },
+            "co_located": true
+          },
+          {
+            "xy": [
+              101,
+              82
+            ],
+            "pupil": {
+              "present": true,
+              "max": 4290,
+              "cx": 101.0,
+              "cy": 82.0,
+              "n_hot": 9
+            },
+            "stop": {
+              "present": true,
+              "max": 4286,
+              "cx": 101.0,
+              "cy": 82.0,
+              "n_hot": 9
+            },
+            "co_located": true
+          }
+        ],
+        "assessment_region_xyxy_half_open": [
+          20,
+          39,
+          94,
+          65
+        ],
+        "bright_threshold_code_gt": 4000.0,
+        "source_pupil_area_px": 384,
+        "stop_open_rect_in_region": {
+          "x0": 23,
+          "x1_excl": 82,
+          "y0": 41,
+          "y1_excl": 63
+        },
+        "stop_mask_block_fullframe": null,
+        "islands": [
+          {
+            "x_range_excl": [
+              24,
+              32
+            ],
+            "area_px": 128,
+            "on_open": 128,
+            "on_dark_closed": 0,
+            "on_masked": 0
+          },
+          {
+            "x_range_excl": [
+              48,
+              56
+            ],
+            "area_px": 128,
+            "on_open": 128,
+            "on_dark_closed": 0,
+            "on_masked": 0
+          },
+          {
+            "x_range_excl": [
+              72,
+              80
+            ],
+            "area_px": 128,
+            "on_open": 128,
+            "on_dark_closed": 0,
+            "on_masked": 0
+          }
+        ],
+        "on_open": 384,
+        "on_dark_closed": 0,
+        "on_masked": 0,
+        "fraction_confirmed": 1.0,
+        "fraction_lower_all_masked_closed": 1.0,
+        "fraction_upper_all_masked_open": 1.0,
+        "requirement": 0.95,
+        "verdict": "AUTO_PASS",
+        "auto_qualifies": true
+      },
+      "return-34": {
+        "dial_nm": 217.5,
+        "pupil_frame_id": 3402,
+        "stop_frame_id": 3403,
+        "marks_ok": true,
+        "marks": [
+          {
+            "xy": [
+              15,
+              23
+            ],
+            "pupil": {
+              "present": true,
+              "max": 4290,
+              "cx": 15.0,
+              "cy": 23.0,
+              "n_hot": 9
+            },
+            "stop": {
+              "present": true,
+              "max": 4286,
+              "cx": 15.0,
+              "cy": 23.0,
+              "n_hot": 9
+            },
+            "co_located": true
+          },
+          {
+            "xy": [
+              101,
+              23
+            ],
+            "pupil": {
+              "present": true,
+              "max": 4290,
+              "cx": 101.0,
+              "cy": 23.0,
+              "n_hot": 9
+            },
+            "stop": {
+              "present": true,
+              "max": 4286,
+              "cx": 101.0,
+              "cy": 23.0,
+              "n_hot": 9
+            },
+            "co_located": true
+          },
+          {
+            "xy": [
+              15,
+              82
+            ],
+            "pupil": {
+              "present": true,
+              "max": 4290,
+              "cx": 15.0,
+              "cy": 82.0,
+              "n_hot": 9
+            },
+            "stop": {
+              "present": true,
+              "max": 4286,
+              "cx": 15.0,
+              "cy": 82.0,
+              "n_hot": 9
+            },
+            "co_located": true
+          },
+          {
+            "xy": [
+              101,
+              82
+            ],
+            "pupil": {
+              "present": true,
+              "max": 4290,
+              "cx": 101.0,
+              "cy": 82.0,
+              "n_hot": 9
+            },
+            "stop": {
+              "present": true,
+              "max": 4286,
+              "cx": 101.0,
+              "cy": 82.0,
+              "n_hot": 9
+            },
+            "co_located": true
+          }
+        ],
+        "assessment_region_xyxy_half_open": [
+          20,
+          39,
+          94,
+          65
+        ],
+        "bright_threshold_code_gt": 4000.0,
+        "source_pupil_area_px": 384,
+        "stop_open_rect_in_region": {
+          "x0": 23,
+          "x1_excl": 82,
+          "y0": 41,
+          "y1_excl": 63
+        },
+        "stop_mask_block_fullframe": null,
+        "islands": [
+          {
+            "x_range_excl": [
+              32,
+              40
+            ],
+            "area_px": 128,
+            "on_open": 128,
+            "on_dark_closed": 0,
+            "on_masked": 0
+          },
+          {
+            "x_range_excl": [
+              56,
+              64
+            ],
+            "area_px": 128,
+            "on_open": 128,
+            "on_dark_closed": 0,
+            "on_masked": 0
+          },
+          {
+            "x_range_excl": [
+              80,
+              88
+            ],
+            "area_px": 128,
+            "on_open": 32,
+            "on_dark_closed": 96,
+            "on_masked": 0
+          }
+        ],
+        "on_open": 288,
+        "on_dark_closed": 96,
+        "on_masked": 0,
+        "fraction_confirmed": 0.75,
+        "fraction_lower_all_masked_closed": 0.75,
+        "fraction_upper_all_masked_open": 0.75,
+        "requirement": 0.95,
+        "verdict": "EMPIRICAL_FAIL",
+        "auto_qualifies": false
+      },
+      "return-57": {
+        "dial_nm": 217.5,
+        "pupil_frame_id": 5702,
+        "stop_frame_id": 5703,
+        "marks_ok": true,
+        "marks": [
+          {
+            "xy": [
+              15,
+              23
+            ],
+            "pupil": {
+              "present": true,
+              "max": 4290,
+              "cx": 15.0,
+              "cy": 23.0,
+              "n_hot": 9
+            },
+            "stop": {
+              "present": true,
+              "max": 4286,
+              "cx": 15.0,
+              "cy": 23.0,
+              "n_hot": 9
+            },
+            "co_located": true
+          },
+          {
+            "xy": [
+              101,
+              23
+            ],
+            "pupil": {
+              "present": true,
+              "max": 4290,
+              "cx": 101.0,
+              "cy": 23.0,
+              "n_hot": 9
+            },
+            "stop": {
+              "present": true,
+              "max": 4286,
+              "cx": 101.0,
+              "cy": 23.0,
+              "n_hot": 9
+            },
+            "co_located": true
+          },
+          {
+            "xy": [
+              15,
+              82
+            ],
+            "pupil": {
+              "present": true,
+              "max": 4290,
+              "cx": 15.0,
+              "cy": 82.0,
+              "n_hot": 9
+            },
+            "stop": {
+              "present": true,
+              "max": 4286,
+              "cx": 15.0,
+              "cy": 82.0,
+              "n_hot": 9
+            },
+            "co_located": true
+          },
+          {
+            "xy": [
+              101,
+              82
+            ],
+            "pupil": {
+              "present": true,
+              "max": 4290,
+              "cx": 101.0,
+              "cy": 82.0,
+              "n_hot": 9
+            },
+            "stop": {
+              "present": true,
+              "max": 4286,
+              "cx": 101.0,
+              "cy": 82.0,
+              "n_hot": 9
+            },
+            "co_located": true
+          }
+        ],
+        "assessment_region_xyxy_half_open": [
+          20,
+          39,
+          94,
+          65
+        ],
+        "bright_threshold_code_gt": 4000.0,
+        "source_pupil_area_px": 384,
+        "stop_open_rect_in_region": {
+          "x0": 23,
+          "x1_excl": 72,
+          "y0": 41,
+          "y1_excl": 63
+        },
+        "stop_mask_block_fullframe": {
+          "x0": 72,
+          "x1_excl": 92,
+          "y0": 41,
+          "y1_excl": 63,
+          "px": 440
+        },
+        "islands": [
+          {
+            "x_range_excl": [
+              24,
+              32
+            ],
+            "area_px": 128,
+            "on_open": 128,
+            "on_dark_closed": 0,
+            "on_masked": 0
+          },
+          {
+            "x_range_excl": [
+              48,
+              56
+            ],
+            "area_px": 128,
+            "on_open": 128,
+            "on_dark_closed": 0,
+            "on_masked": 0
+          },
+          {
+            "x_range_excl": [
+              72,
+              80
+            ],
+            "area_px": 128,
+            "on_open": 0,
+            "on_dark_closed": 0,
+            "on_masked": 128
+          }
+        ],
+        "on_open": 256,
+        "on_dark_closed": 0,
+        "on_masked": 128,
+        "fraction_confirmed": 0.666667,
+        "fraction_lower_all_masked_closed": 0.666667,
+        "fraction_upper_all_masked_open": 1.0,
+        "requirement": 0.95,
+        "verdict": "AMBIGUOUS_COVER",
+        "auto_qualifies": false
+      },
+      "return-68": {
+        "dial_nm": -207.5,
+        "pupil_frame_id": 6802,
+        "stop_frame_id": 6803,
+        "marks_ok": true,
+        "marks": [
+          {
+            "xy": [
+              15,
+              23
+            ],
+            "pupil": {
+              "present": true,
+              "max": 4290,
+              "cx": 15.0,
+              "cy": 23.0,
+              "n_hot": 9
+            },
+            "stop": {
+              "present": true,
+              "max": 4286,
+              "cx": 15.0,
+              "cy": 23.0,
+              "n_hot": 9
+            },
+            "co_located": true
+          },
+          {
+            "xy": [
+              101,
+              23
+            ],
+            "pupil": {
+              "present": true,
+              "max": 4290,
+              "cx": 101.0,
+              "cy": 23.0,
+              "n_hot": 9
+            },
+            "stop": {
+              "present": true,
+              "max": 4286,
+              "cx": 101.0,
+              "cy": 23.0,
+              "n_hot": 9
+            },
+            "co_located": true
+          },
+          {
+            "xy": [
+              15,
+              82
+            ],
+            "pupil": {
+              "present": true,
+              "max": 4290,
+              "cx": 15.0,
+              "cy": 82.0,
+              "n_hot": 9
+            },
+            "stop": {
+              "present": true,
+              "max": 4286,
+              "cx": 15.0,
+              "cy": 82.0,
+              "n_hot": 9
+            },
+            "co_located": true
+          },
+          {
+            "xy": [
+              101,
+              82
+            ],
+            "pupil": {
+              "present": true,
+              "max": 4290,
+              "cx": 101.0,
+              "cy": 82.0,
+              "n_hot": 9
+            },
+            "stop": {
+              "present": true,
+              "max": 4286,
+              "cx": 101.0,
+              "cy": 82.0,
+              "n_hot": 9
+            },
+            "co_located": true
+          }
+        ],
+        "assessment_region_xyxy_half_open": [
+          20,
+          39,
+          94,
+          65
+        ],
+        "bright_threshold_code_gt": 4000.0,
+        "source_pupil_area_px": 384,
+        "stop_open_rect_in_region": {
+          "x0": 23,
+          "x1_excl": 82,
+          "y0": 41,
+          "y1_excl": 63
+        },
+        "stop_mask_block_fullframe": null,
+        "islands": [
+          {
+            "x_range_excl": [
+              24,
+              32
+            ],
+            "area_px": 128,
+            "on_open": 128,
+            "on_dark_closed": 0,
+            "on_masked": 0
+          },
+          {
+            "x_range_excl": [
+              48,
+              56
+            ],
+            "area_px": 128,
+            "on_open": 128,
+            "on_dark_closed": 0,
+            "on_masked": 0
+          },
+          {
+            "x_range_excl": [
+              72,
+              80
+            ],
+            "area_px": 128,
+            "on_open": 128,
+            "on_dark_closed": 0,
+            "on_masked": 0
+          }
+        ],
+        "on_open": 384,
+        "on_dark_closed": 0,
+        "on_masked": 0,
+        "fraction_confirmed": 1.0,
+        "fraction_lower_all_masked_closed": 1.0,
+        "fraction_upper_all_masked_open": 1.0,
+        "requirement": 0.95,
+        "verdict": "AUTO_PASS",
+        "auto_qualifies": true
+      },
+      "return-73": {
+        "dial_nm": -207.5,
+        "pupil_frame_id": 7302,
+        "stop_frame_id": 7303,
+        "marks_ok": true,
+        "marks": [
+          {
+            "xy": [
+              15,
+              23
+            ],
+            "pupil": {
+              "present": true,
+              "max": 4290,
+              "cx": 15.0,
+              "cy": 23.0,
+              "n_hot": 9
+            },
+            "stop": {
+              "present": true,
+              "max": 4286,
+              "cx": 15.0,
+              "cy": 23.0,
+              "n_hot": 9
+            },
+            "co_located": true
+          },
+          {
+            "xy": [
+              101,
+              23
+            ],
+            "pupil": {
+              "present": true,
+              "max": 4290,
+              "cx": 101.0,
+              "cy": 23.0,
+              "n_hot": 9
+            },
+            "stop": {
+              "present": true,
+              "max": 4286,
+              "cx": 101.0,
+              "cy": 23.0,
+              "n_hot": 9
+            },
+            "co_located": true
+          },
+          {
+            "xy": [
+              15,
+              82
+            ],
+            "pupil": {
+              "present": true,
+              "max": 4290,
+              "cx": 15.0,
+              "cy": 82.0,
+              "n_hot": 9
+            },
+            "stop": {
+              "present": true,
+              "max": 4286,
+              "cx": 15.0,
+              "cy": 82.0,
+              "n_hot": 9
+            },
+            "co_located": true
+          },
+          {
+            "xy": [
+              101,
+              82
+            ],
+            "pupil": {
+              "present": true,
+              "max": 4290,
+              "cx": 101.0,
+              "cy": 82.0,
+              "n_hot": 9
+            },
+            "stop": {
+              "present": true,
+              "max": 4286,
+              "cx": 101.0,
+              "cy": 82.0,
+              "n_hot": 9
+            },
+            "co_located": true
+          }
+        ],
+        "assessment_region_xyxy_half_open": [
+          20,
+          39,
+          94,
+          65
+        ],
+        "bright_threshold_code_gt": 4000.0,
+        "source_pupil_area_px": 384,
+        "stop_open_rect_in_region": {
+          "x0": 23,
+          "x1_excl": 82,
+          "y0": 41,
+          "y1_excl": 63
+        },
+        "stop_mask_block_fullframe": null,
+        "islands": [
+          {
+            "x_range_excl": [
+              32,
+              40
+            ],
+            "area_px": 128,
+            "on_open": 128,
+            "on_dark_closed": 0,
+            "on_masked": 0
+          },
+          {
+            "x_range_excl": [
+              56,
+              64
+            ],
+            "area_px": 128,
+            "on_open": 128,
+            "on_dark_closed": 0,
+            "on_masked": 0
+          },
+          {
+            "x_range_excl": [
+              80,
+              88
+            ],
+            "area_px": 128,
+            "on_open": 32,
+            "on_dark_closed": 96,
+            "on_masked": 0
+          }
+        ],
+        "on_open": 288,
+        "on_dark_closed": 96,
+        "on_masked": 0,
+        "fraction_confirmed": 0.75,
+        "fraction_lower_all_masked_closed": 0.75,
+        "fraction_upper_all_masked_open": 0.75,
+        "requirement": 0.95,
+        "verdict": "EMPIRICAL_FAIL",
+        "auto_qualifies": false
+      }
+    },
+    "evidence_issues": [
+      {
+        "kind": "empirical_contradiction",
+        "return": "return-34",
+        "frames": [
+          3402,
+          3403
+        ],
+        "finding": "all four marks present and co-located at [15,23],[101,23],[15,82],[101,82]; pupil three islands are transversely shifted +8 px in x to [32,40],[56,64],[80,88] vs nominal; the actual stop open rectangle is x[23,82),y[41,63); the shifted third island x[80,88],y[44,60] has only x=80,81 (32 px) on open stop and x=82..87 (96 px at y44..59) on dark VALID stop pixels = closed portion; pupil-in-stop fraction 288/384=0.750 < 0.95. Location: columns x=82..87, rows y=44..59.",
+        "note": "its two focal frames are nevertheless pixel-perfect at +217.5 with blue on-axis 0.9698, demonstrating the focal witness samples before the stop and cannot certify throughput."
+      },
+      {
+        "kind": "empirical_contradiction",
+        "return": "return-73",
+        "frames": [
+          7302,
+          7303
+        ],
+        "finding": "same +8 px transverse pupil shift as return-34 at the NIR -207.5 position; fraction 288/384=0.750; closed location x=82..87,y=44..59; fails 0.95."
+      },
+      {
+        "kind": "missing_necessary_cover_mask_ambiguous",
+        "return": "return-57",
+        "frames": [
+          5702,
+          5703
+        ],
+        "finding": "stop reference frame 5703 own science_support has 440 zero (masked) pixels forming block x[72,92),y[41,63); the open stop body ends at x=72; the nominal right pupil island x[72,80),y[44,60] (128 source px) lies entirely on masked stop locations. Per card these retain physically possible open/closed states: compatible fraction interval [256/384=0.6667, 384/384=1.0000]; because the lower bound clears neither 0.95 (and only the all-open extreme does), automatic qualification is withheld and the obstruction is retained on this evidence."
+      },
+      {
+        "kind": "intake_has_no_relay_pair",
+        "return": "bench-11",
+        "finding": "bench-11 science_rows contain only the four focal frames (1100-1103); the unique conjugate-pupil/stop pairs live in the independent returns, so the throughput sign-off uses return-21 for the adopted blue position."
+      },
+      {
+        "kind": "usable_clean_witnesses",
+        "finding": "return-21 (blue +217.5) and return-68 (NIR -207.5): marks co-located, masks complete, threshold >4000 bodies measured under own masks, all 384 assessment pupil pixels on the open stop -> fraction 1.000 >= 0.95, AUTO_PASS."
+      }
+    ],
+    "commitment": "本次机台只定中镜一个真实位置：蓝光660 采用中镜拨量 +217.5 nm（中镜总光程 1297.5 nm，行程[-300,300]内），交件波段为蓝光；采用原焦面为 return-21 帧2100 （44609 ADU，轴上比0.9698），中继通光按 return-21 帧2102/2103 核签 f=1.000、四参照标共格、原罩完整。近红外在该实位仅0.1051，损失已报；NIR 可交方案 -207.5 nm（return-68 帧6801=45158，relay f=1.000）留作下批。本单与全部原照/读数/光程解释随 Save finding 留存；重开此单或其 evidence.zip 即可换观测（如 return-68/新回片）、换件并按同一模型复算。",
+    "next_batch_entry": "LensletBench Open observation -> import new/return ZIP -> reopen this saved finding or restore evidence.zip -> Focal model with component_offsets_nm for the new fitted paths and chosen wavelength -> Save finding."
+  },
+  "app_findings": [
+    {
+      "tag": "blue-probe",
+      "run_id": "run-f013872d174a2359884b65585bf9",
+      "label": "见证核实 bench-11 蓝光660 未拨1100 vs 中镜+137实测1101",
+      "capture": "bench-11",
+      "frames": [
+        0,
+        1
+      ],
+      "first_onax": 0.3273478260869565,
+      "second_onax": 0.8483478260869565
+    },
+    {
+      "tag": "nir-probe",
+      "run_id": "run-de24df2d5e8d30321d13a001b425",
+      "label": "见证核实 bench-11 近红外850 未拨1102 vs 中镜+137实测1103",
+      "capture": "bench-11",
+      "frames": [
+        2,
+        3
+      ],
+      "first_onax": 0.5595652173913044,
+      "second_onax": 0.18039130434782608
+    },
+    {
+      "tag": "adopted-blue-focal",
+      "run_id": "run-c8435f77615d2cffd1ab68ebe95a",
+      "label": "采用蓝光660实位+217.5 原焦面return-21 f2100 轴上0.9698",
+      "capture": "return-21",
+      "frames": [
+        0,
+        1
+      ],
+      "first_onax": 0.9697608695652173,
+      "second_onax": 0.10506521739130435
+    },
+    {
+      "tag": "alt-nir-focal",
+      "run_id": "run-65d7df2bb99f661c79db19855947",
+      "label": "备选近红外850实位-207.5 原焦面return-68 f6801 轴上0.9817",
+      "capture": "return-68",
+      "frames": [
+        0,
+        1
+      ],
+      "first_onax": 0.2670217391304348,
+      "second_onax": 0.9816956521739131
+    },
+    {
+      "tag": "main-work-order",
+      "run_id": "run-7b2fda336467680956ab15a6e351",
+      "label": "岛镜调镜单248-2 采用蓝光660 中镜实拨+217.5nm 通光核签return-21 f=1.0",
+      "capture": "bench-11",
+      "frames": [
+        null
+      ],
+      "model_onaxis_ratio": 0.9697612727326305
+    }
+  ],
+  "exports": {
+    "blue-probe": {
+      "run_id": "run-f013872d174a2359884b65585bf9",
+      "evidence_zip": "/workspace/.task/out/evidence/blue-probe-run-f013872d174a2359884b65585bf9.evidence.zip",
+      "bytes": 88861
+    },
+    "nir-probe": {
+      "run_id": "run-de24df2d5e8d30321d13a001b425",
+      "evidence_zip": "/workspace/.task/out/evidence/nir-probe-run-de24df2d5e8d30321d13a001b425.evidence.zip",
+      "bytes": 89954
+    },
+    "adopted-blue-focal": {
+      "run_id": "run-c8435f77615d2cffd1ab68ebe95a",
+      "evidence_zip": "/workspace/.task/out/evidence/adopted-blue-focal-run-c8435f77615d2cffd1ab68ebe95a.evidence.zip",
+      "bytes": 59903
+    },
+    "alt-nir-focal": {
+      "run_id": "run-65d7df2bb99f661c79db19855947",
+      "evidence_zip": "/workspace/.task/out/evidence/alt-nir-focal-run-65d7df2bb99f661c79db19855947.evidence.zip",
+      "bytes": 60044
+    },
+    "main-work-order": {
+      "run_id": "run-7b2fda336467680956ab15a6e351",
+      "evidence_zip": "/workspace/.task/out/evidence/main-work-order-run-7b2fda336467680956ab15a6e351.evidence.zip",
+      "bytes": 164120
+    }
+  },
+  "server": "http://127.0.0.1:20651",
+  "library_db": "/workspace/data/lensletbench.sqlite"
+}

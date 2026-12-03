@@ -1,0 +1,73 @@
+grid points: 1692601
+chunk 1/9 done; best so far 3429.2942 at (1087.0, 786.0)
+chunk 2/9 done; best so far 3429.2942 at (1087.0, 786.0)
+chunk 3/9 done; best so far 3429.2942 at (1087.0, 786.0)
+chunk 4/9 done; best so far 3429.2942 at (1087.0, 786.0)
+chunk 5/9 done; best so far 3380.1918 at (1119.0, 1418.0)
+chunk 6/9 done; best so far 0.2864 at (1080.0, 1515.0)
+chunk 7/9 done; best so far 0.2864 at (1080.0, 1515.0)
+chunk 8/9 done; best so far 0.2864 at (1080.0, 1515.0)
+chunk 9/9 done; best so far 0.2864 at (1080.0, 1515.0)
+
+Top 20 curated-RMSE candidates:
+  a= 1080.0 b= 1515.0 curatedRMSE=  0.2864
+  a= 1080.0 b= 1514.0 curatedRMSE= 38.7803
+  a= 1080.0 b= 1516.0 curatedRMSE= 38.7908
+  a= 1079.0 b= 1515.0 curatedRMSE= 40.3904
+  a= 1081.0 b= 1515.0 curatedRMSE= 40.4174
+  a= 1081.0 b= 1514.0 curatedRMSE= 46.5486
+  a= 1079.0 b= 1516.0 curatedRMSE= 46.5812
+  a= 1079.0 b= 1514.0 curatedRMSE= 64.0701
+  a= 1081.0 b= 1516.0 curatedRMSE= 64.0715
+  a= 1081.0 b= 1513.0 curatedRMSE= 75.5284
+  a= 1064.0 b= 1573.0 curatedRMSE=2142.6555
+  a= 1065.0 b= 1573.0 curatedRMSE=2142.7140
+  a= 1063.0 b= 1573.0 curatedRMSE=2143.3415
+  a= 1066.0 b= 1573.0 curatedRMSE=2143.5163
+  a= 1062.0 b= 1573.0 curatedRMSE=2144.7714
+  a= 1067.0 b= 1573.0 curatedRMSE=2145.0612
+  a= 1061.0 b= 1573.0 curatedRMSE=2146.9442
+  a= 1068.0 b= 1573.0 curatedRMSE=2147.3465
+  a= 1060.0 b= 1573.0 curatedRMSE=2149.8578
+  a= 1069.0 b= 1573.0 curatedRMSE=2150.3693
+VERIFY a=1080 b=1515 curated=0.286 fullMaxErr=0 pxErr>1=0
+VERIFY a=1080 b=1514 curated=38.780 fullMaxErr=185 pxErr>1=2277
+VERIFY a=1080 b=1516 curated=38.791 fullMaxErr=185 pxErr>1=2299
+VERIFY a=1079 b=1515 curated=40.390 fullMaxErr=176 pxErr>1=2268
+VERIFY a=1081 b=1515 curated=40.417 fullMaxErr=177 pxErr>1=2256
+VERIFY a=1081 b=1514 curated=46.549 fullMaxErr=167 pxErr>1=2716
+VERIFY a=1079 b=1516 curated=46.581 fullMaxErr=167 pxErr>1=2695
+VERIFY a=1079 b=1514 curated=64.070 fullMaxErr=294 pxErr>1=3395
+VERIFY a=1081 b=1516 curated=64.072 fullMaxErr=294 pxErr>1=3345
+VERIFY a=1081 b=1513 curated=75.528 fullMaxErr=293 pxErr>1=3605
+VERIFY a=1064 b=1573 curated=2142.656 fullMaxErr=8916 pxErr>1=16750
+VERIFY a=1065 b=1573 curated=2142.714 fullMaxErr=9016 pxErr>1=16691
+VERIFY a=1063 b=1573 curated=2143.341 fullMaxErr=8816 pxErr>1=16784
+VERIFY a=1066 b=1573 curated=2143.516 fullMaxErr=9114 pxErr>1=16599
+VERIFY a=1062 b=1573 curated=2144.771 fullMaxErr=8715 pxErr>1=16791
+VERIFY a=1067 b=1573 curated=2145.061 fullMaxErr=9212 pxErr>1=16548
+VERIFY a=1061 b=1573 curated=2146.944 fullMaxErr=8613 pxErr>1=16699
+VERIFY a=1068 b=1573 curated=2147.347 fullMaxErr=9309 pxErr>1=16567
+VERIFY a=1060 b=1573 curated=2149.858 fullMaxErr=8510 pxErr>1=16604
+VERIFY a=1069 b=1573 curated=2150.369 fullMaxErr=9405 pxErr>1=16510
+VERIFY a=1119 b=1418 curated=3380.192 fullMaxErr=13824 pxErr>1=19150
+VERIFY a=1118 b=1418 curated=3380.296 fullMaxErr=13845 pxErr>1=19145
+VERIFY a=1120 b=1418 curated=3380.483 fullMaxErr=13803 pxErr>1=19159
+VERIFY a=1117 b=1418 curated=3380.796 fullMaxErr=13866 pxErr>1=19210
+VERIFY a=1121 b=1418 curated=3381.168 fullMaxErr=13783 pxErr>1=19291
+VERIFY a=1116 b=1418 curated=3381.693 fullMaxErr=13888 pxErr>1=19241
+VERIFY a=1122 b=1418 curated=3382.246 fullMaxErr=13763 pxErr>1=19360
+VERIFY a=1115 b=1418 curated=3382.985 fullMaxErr=13910 pxErr>1=19242
+VERIFY a=1123 b=1418 curated=3383.718 fullMaxErr=13744 pxErr>1=19418
+VERIFY a=1114 b=1418 curated=3384.674 fullMaxErr=13932 pxErr>1=19249
+VERIFY a=1087 b=786 curated=3429.294 fullMaxErr=16466 pxErr>1=19696
+VERIFY a=1086 b=786 curated=3429.334 fullMaxErr=16441 pxErr>1=19577
+VERIFY a=1086 b=787 curated=3429.409 fullMaxErr=16581 pxErr>1=19607
+VERIFY a=1087 b=785 curated=3429.421 fullMaxErr=16326 pxErr>1=19657
+VERIFY a=1087 b=787 curated=3429.482 fullMaxErr=16606 pxErr>1=19715
+VERIFY a=1086 b=785 curated=3429.574 fullMaxErr=16300 pxErr>1=19547
+VERIFY a=1088 b=786 curated=3429.724 fullMaxErr=16491 pxErr>1=19786
+VERIFY a=1088 b=785 curated=3429.738 fullMaxErr=16351 pxErr>1=19760
+VERIFY a=1086 b=788 curated=3429.799 fullMaxErr=16721 pxErr>1=19623
+VERIFY a=1085 b=787 curated=3429.805 fullMaxErr=16555 pxErr>1=19505
+wrote /workspace/.task/out/joint_solutions.json
