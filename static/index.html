@@ -1,0 +1,130 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>LensletBench</title>
+  <link rel="stylesheet" href="/static/bench.css">
+  <script src="/static/bench.js" defer></script>
+</head>
+<body>
+<header class="topbar">
+  <a class="wordmark" href="/">LensletBench <span>Wavefront workbench</span></a>
+  <nav id="categories" aria-label="Measurement workspaces">
+    <button type="button" data-category="Detector" aria-selected="true">Detector</button>
+    <button type="button" data-category="Pupil" aria-selected="false">Pupil</button>
+    <button type="button" data-category="Loop" aria-selected="false">Mirror loop</button>
+    <button type="button" data-category="Science" aria-selected="false">Science camera</button>
+  </nav>
+  <button class="exchange-button" id="open-exchange" type="button">Exchange</button>
+</header>
+<main class="workspace" id="workspace">
+  <aside class="library">
+    <section class="source-header">
+      <h1>Observations</h1>
+      <label for="sample">Sample acquisition</label>
+      <select id="sample" aria-label="Sample acquisition"></select>
+      <button id="load-sample" class="primary full" type="button">Open sample</button>
+      <form id="upload-form" class="upload-form">
+        <label for="upload-file" class="file-label">Import AOT FITS or ZIP</label>
+        <input id="upload-file" type="file" accept=".fits,.fit,.zip">
+        <button id="import-capture" type="submit" class="quiet" disabled>Import selected file</button>
+      </form>
+    </section>
+    <section class="stack">
+      <h2>Open sources</h2>
+      <div id="capture-list" class="list"><p class="muted">Open a sample or import original data.</p></div>
+    </section>
+    <section class="stack">
+      <h2>Saved findings</h2>
+      <div id="saved-list" class="list"><p class="muted">Saved measurements appear here.</p></div>
+    </section>
+  </aside>
+
+  <section class="stage" aria-label="Observation display">
+    <div class="stage-header">
+      <div>
+        <span id="source-kind" class="source-kind">Procedural preview</span>
+        <h2 id="capture-name">Split pupil</h2>
+      </div>
+      <div class="stage-actions">
+        <a id="source-export" class="quiet original-link" hidden>Original file</a>
+        <button class="quiet" id="toggle-mask" type="button" aria-pressed="false" disabled>Mask</button>
+      </div>
+    </div>
+    <div class="figure-caption">
+      <div class="view-switch" aria-label="Source or measured image">
+        <button id="view-original" class="quiet" type="button" aria-pressed="true">Original</button>
+        <button id="view-result" class="quiet" type="button" aria-pressed="false" disabled>Result</button>
+      </div>
+      <label id="layer-control" for="layer" hidden><span class="sr-only">Result layer</span><select id="layer"></select></label>
+    </div>
+    <div id="figure" class="figure">
+      <img id="optical-image" src="/preview.png" alt="Detector preview of a procedural lenslet acquisition">
+      <canvas id="annotation" aria-hidden="true"></canvas>
+    </div>
+    <div class="scale-bar" aria-hidden="true"><span id="legend-low"></span><span class="spectrum" id="spectrum"></span><span id="legend-high"></span></div>
+    <div id="image-readout" class="image-readout" aria-live="polite">
+      <span id="readout">Select a detector pixel to read the original value.</span>
+      <a id="aperture-export" hidden>Download lenslet original</a>
+    </div>
+    <p id="source-note" class="source-note" hidden></p>
+    <div class="stage-footer" id="status" role="status" aria-live="polite"></div>
+  </section>
+
+  <aside class="inspector" aria-label="Optical measurements">
+    <section class="controls">
+      <h2>Measure</h2>
+      <label for="operation">Operation</label>
+      <select id="operation" aria-label="Operation"></select>
+      <div class="selector-grid" id="common-options">
+        <label>Detector frame <input id="frame-index" type="number" min="0" max="0" step="1" value="0"></label>
+        <label id="source-control" hidden>Slope source <select id="gradient-source"><option value="camera">Detector spots</option><option value="telemetry">Recorded slopes</option></select></label>
+      </div>
+      <label id="alternate-control" for="alternate" hidden>Independent observation<select id="alternate"><option value="">Another frame in this observation</option></select></label>
+      <div class="selector-grid" id="operation-controls"></div>
+      <details id="advanced">
+        <summary>Advanced parameters</summary>
+        <label for="options" class="sr-only">Operation parameters in JSON format</label>
+        <textarea id="options" rows="5" spellcheck="false" placeholder="{}">{}</textarea>
+      </details>
+      <button id="measure" class="primary full" type="button" disabled>Run measurement</button>
+    </section>
+
+    <section class="findings" id="finding-panel">
+      <h2>Finding</h2>
+      <p class="muted" id="finding-empty">Run a measurement to see its measured values and original support.</p>
+      <div id="finding-content" hidden>
+        <div class="finding-quantity"><output id="primary-value">—</output><span id="primary-unit"></span></div>
+        <p id="primary-label" class="primary-label"></p>
+        <dl id="finding-details"></dl>
+        <details id="table-panel" hidden><summary id="table-name">Recorded values</summary><div class="grid-scroll"><table id="finding-table"></table></div></details>
+        <form id="save-form">
+          <label for="finding-name">Finding name</label>
+          <input id="finding-name" name="finding-name" required maxlength="95" placeholder="Name this measurement">
+          <button id="save-finding" class="primary full" type="submit">Save finding</button>
+        </form>
+        <div class="evidence-actions">
+          <button id="reproduce" class="quiet" type="button">Reproduce</button>
+          <a id="report-export" class="quiet">Report CSV</a>
+          <a id="numeric-export" class="quiet">Numerical ZIP</a>
+          <a id="evidence-export" class="quiet" hidden>Evidence ZIP</a>
+        </div>
+        <p id="finding-state" class="finding-state" role="status" aria-live="polite"></p>
+      </div>
+    </section>
+  </aside>
+</main>
+
+<dialog id="exchange-dialog" aria-labelledby="exchange-title">
+  <form method="dialog" class="dialog-head">
+    <h2 id="exchange-title">Exchange evidence</h2>
+    <button class="quiet" type="submit">Close</button>
+  </form>
+  <p>Check that an evidence ZIP reproduces from its original observations before restoring the finding.</p>
+  <label for="exchange-file">Evidence ZIP</label><input id="exchange-file" type="file" accept=".zip">
+  <div class="dialog-actions"><button id="inspect-archive" class="quiet" type="button">Check evidence</button><button id="restore-archive" class="primary" type="button" disabled>Restore finding</button></div>
+  <div id="exchange-result" role="status" aria-live="polite"></div>
+</dialog>
+</body>
+</html>

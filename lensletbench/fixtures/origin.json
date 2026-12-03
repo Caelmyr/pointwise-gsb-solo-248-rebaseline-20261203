@@ -1,0 +1,159 @@
+[
+  {
+    "path": "eris-ngs.zip",
+    "source": "ERIS_NGS_20230331_012546.fits",
+    "original_md5": "b5b507d6dccc1c91f17ccf685177bd41",
+    "original_sha256": "b6f1a3a9301c592dfc19398669d5c9ea21ff10a805453df6cdd5c0b392fc59c8",
+    "subset_sha256": "1b0d7a00c8847babdfaeedf5e0d68f71ee8b4789af421d36a14148c99a40656f",
+    "arrays": {
+      "camera": [
+        8,
+        240,
+        240
+      ],
+      "pupil": [
+        40,
+        40
+      ],
+      "dark": [
+        240,
+        240
+      ],
+      "weights": [
+        240,
+        240
+      ],
+      "ccd_support": [
+        240,
+        240
+      ],
+      "camera_clock": [
+        8,
+        2
+      ],
+      "recorded_slopes": [
+        1000,
+        2,
+        1240
+      ],
+      "commands": [
+        1000,
+        1156
+      ]
+    }
+  },
+  {
+    "path": "eris-lgs.zip",
+    "source": "ERIS_LGS_20230331_015420.fits",
+    "original_md5": "1a529e79a8e7ffe541170b7faabdc16f",
+    "original_sha256": "78e005f03da4410b3c12d2ad1b16484968b5d54c7dbaa5ad8c008e06bf88e24d",
+    "subset_sha256": "0ca6f0bee0b0d62b615abccf7418d00020ffae456795cfdee9a1b72f7f25d91c",
+    "arrays": {
+      "camera": [
+        8,
+        240,
+        240
+      ],
+      "pupil": [
+        40,
+        40
+      ],
+      "dark": [
+        240,
+        240
+      ],
+      "weights": [
+        240,
+        240
+      ],
+      "ccd_support": [
+        240,
+        240
+      ],
+      "camera_clock": [
+        8,
+        2
+      ],
+      "recorded_slopes": [
+        1000,
+        2,
+        1240
+      ],
+      "commands": [
+        1000,
+        1156
+      ]
+    }
+  },
+  {
+    "path": "eris-truth.zip",
+    "source": "ERIS_LGS_20230331_015420.fits",
+    "original_md5": "1a529e79a8e7ffe541170b7faabdc16f",
+    "original_sha256": "78e005f03da4410b3c12d2ad1b16484968b5d54c7dbaa5ad8c008e06bf88e24d",
+    "subset_sha256": "6ca33e12d68c647153805d42300a6f5a1149d094b64d8df93ba0222ff91be903",
+    "arrays": {
+      "camera": [
+        8,
+        240,
+        240
+      ],
+      "pupil": [
+        4,
+        4
+      ],
+      "camera_clock": [
+        8,
+        2
+      ]
+    }
+  },
+  {
+    "path": "papyrus.zip",
+    "source": "PAPYRUS_SHWFS_20230330_2209_FDBCC561.fits",
+    "original_md5": "23e6f8a9225a5a65915c07ad6c22723d",
+    "original_sha256": "58c24a177b7fc177d0d6cc347688dc0a3823fe0bfd9068d6e64d0267768d6215",
+    "subset_sha256": "de6c14dd756078d1c1d88aabcd3269a0de707902e4c65a84868d9f807963dd6e",
+    "arrays": {
+      "camera": [
+        8,
+        512,
+        512
+      ],
+      "pupil": [
+        32,
+        32
+      ],
+      "camera_clock": [
+        8,
+        2
+      ],
+      "recorded_slopes": [
+        14,
+        2,
+        144
+      ],
+      "slope_clock": [
+        14,
+        2
+      ],
+      "commands": [
+        9,
+        241
+      ],
+      "command_clock": [
+        9,
+        2
+      ],
+      "response_matrix": [
+        2,
+        144,
+        241
+      ],
+      "interaction_matrix": [
+        241,
+        2,
+        144
+      ]
+    }
+  }
+]
